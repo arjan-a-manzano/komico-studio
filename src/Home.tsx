@@ -8,7 +8,7 @@ import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import NavbarLargeScreen from "./NavbarLargeScreen.tsx";
+import Navbar from "./Navbar.tsx";
 import Footer from "./Footer.tsx";
 
 import { cn } from "@/lib/utils"; // Common location in Shadcn UI
@@ -16,7 +16,7 @@ import { buttonVariants } from "@/components/ui/button";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 
 import { Link } from "react-router";
-import NavbarPhone from "./NavbarPhone.tsx";
+// import NavbarPhone from "./NavbarPhone.tsx";
 import CTA from "./CTA.tsx";
 
 import Tilt from "react-parallax-tilt";
@@ -109,8 +109,7 @@ function Home() {
         content="I'm Floyd Escuadra, a first-year Business student at the University of Santo Tomas with a passion for creativity, marketing, and technology. With experience in graphic design, branding, website development, and application development, I enjoy building digital experiences that blend creativity with strategy."
       />
 
-      <NavbarLargeScreen />
-      <NavbarPhone />
+      <Navbar></Navbar>
 
       <main>
         {/* 
