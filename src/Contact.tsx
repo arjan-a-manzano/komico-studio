@@ -1,6 +1,6 @@
 import "./index.css";
 
-import NavbarLargeScreen from "./Navbar.tsx";
+import NavbarLargeScreen from "./NavbarLargeScreen.tsx";
 import Footer from "./Footer.tsx";
 import NavbarPhone from "./NavbarPhone.tsx";
 
