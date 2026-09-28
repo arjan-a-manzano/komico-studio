@@ -8,7 +8,6 @@ import "react-photo-view/dist/react-photo-view.css";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SlantedTitle from "@/SlantedTitle";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 import StreamableEmbed from "@/StreamableEmbed";
@@ -72,15 +71,6 @@ function Peerkada() {
         className="bg-floyd-white relative flex w-full flex-col items-center"
         style={{ height: `${peerkadaContentSize.height}px` }}
       >
-        {/* Project title (slanted yellow bar) */}
-        <SlantedTitle
-          bgColor="bg-floyd-yellow/50"
-          flipped={true}
-          transparentBlur={true}
-        >
-          PEERKADA
-        </SlantedTitle>
-
         {/* Project content */}
         <div
           className="bg-floyd-white absolute z-0 flex w-full max-w-[1920px] flex-col items-center"
@@ -365,7 +355,7 @@ function Peerkada() {
                 <PhotoView src="/assets/Peerkada/Peerkada_Website_Home.jpg">
                   <img
                     src="/assets/Peerkada/Peerkada_Website_Home.webp"
-                    className="aspect-192/509 col-span-1 h-full w-full object-cover object-top"
+                    className="col-span-1 aspect-192/509 h-full w-full object-cover object-top"
                     loading="lazy"
                     alt="Homepage of Peerkada's portfolio website"
                   ></img>
@@ -374,7 +364,7 @@ function Peerkada() {
                 <PhotoView src="/assets/Peerkada/Peerkada_Website_Advocacy.jpg">
                   <img
                     src="/assets/Peerkada/Peerkada_Website_Advocacy.webp"
-                    className="aspect-960/703 col-span-1 h-full w-full object-cover object-top"
+                    className="col-span-1 aspect-960/703 h-full w-full object-cover object-top"
                     loading="lazy"
                     alt="Advocacy page of Peerkada's portfolio website"
                   ></img>
@@ -383,7 +373,7 @@ function Peerkada() {
                 <PhotoView src="/assets/Peerkada/Peerkada_Website_Members.jpg">
                   <img
                     src="/assets/Peerkada/Peerkada_Website_Members.webp"
-                    className="aspect-480/811 col-span-1 h-full w-full object-cover object-top"
+                    className="col-span-1 aspect-480/811 h-full w-full object-cover object-top"
                     loading="lazy"
                     alt="Members page of Peerkada's portfolio website"
                   ></img>
@@ -392,7 +382,7 @@ function Peerkada() {
                 <PhotoView src="/assets/Peerkada/Peerkada_Website_Contacts.jpg">
                   <img
                     src="/assets/Peerkada/Peerkada_Website_Contacts.webp"
-                    className="aspect-320/241 col-span-1 h-full w-full object-cover object-top"
+                    className="col-span-1 aspect-320/241 h-full w-full object-cover object-top"
                     loading="lazy"
                     alt="Contacts page of Peerkada's portfolio website"
                   ></img>

@@ -3,16 +3,12 @@ import "../index.css";
 import { PhotoProvider, PhotoView } from "react-photo-view";
 import "react-photo-view/dist/react-photo-view.css";
 
-import SlantedTitle from "@/SlantedTitle";
 import ProjectDetails from "@/ProjectDetails";
 
 function ToLearn() {
   return (
     <>
       <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
-        {/* Project title (slanted yellow bar) */}
-        <SlantedTitle bgColor="bg-floyd-white">TOLEARN</SlantedTitle>
-
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col p-8 xl:p-16">
           {/* Front Section */}
@@ -47,7 +43,7 @@ function ToLearn() {
                 <PhotoView src="/assets/ToLearn/Branding/ToLearn_Billboard_Mockup.png">
                   <img
                     src="/assets/ToLearn/Branding/ToLearn_Billboard_Mockup.webp"
-                    className="aspect-1999/1545 border-floyd-black h-full w-full border-8"
+                    className="border-floyd-black aspect-1999/1545 h-full w-full border-8"
                     loading="eager"
                     alt="Mockup of ToLearn's billboard"
                   ></img>
@@ -70,7 +66,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_1.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_1.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for Company overview"
                 ></img>
@@ -79,7 +75,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_2.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_2.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for Company mission, vision, and value proposition"
                 ></img>
@@ -88,7 +84,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_3.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_3.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for ToLearn logo overview"
                 ></img>
@@ -97,7 +93,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_4.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_4.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for ToLearn logo variations"
                 ></img>
@@ -106,7 +102,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_5.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_5.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for Company color palette"
                 ></img>
@@ -115,7 +111,7 @@ function ToLearn() {
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_6.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_6.webp"
-                  className="aspect-400/309 col-span-1 h-full w-full object-cover"
+                  className="col-span-1 aspect-400/309 h-full w-full object-cover"
                   loading="lazy"
                   alt="Likha Tech Develoment's Design Bible page for Company typography"
                 ></img>

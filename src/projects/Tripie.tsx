@@ -8,7 +8,6 @@ import "react-photo-view/dist/react-photo-view.css";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SlantedTitle from "@/SlantedTitle";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
 import StreamableEmbed from "@/StreamableEmbed";
@@ -159,12 +158,6 @@ function Tripie() {
   return (
     <>
       <main className="flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
-        <SlantedTitle flipped={true} bgColor={"bg-floyd-white"}>
-          TRIPIE
-          <br />
-          TRAVEL & TOURS
-        </SlantedTitle>
-
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col items-center gap-y-24 bg-no-repeat p-8 xl:p-16">
           {/* Front Section */}
@@ -302,7 +295,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_2.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_2.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for company overview"
                 ></img>
@@ -311,7 +304,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_3.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_3.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for company mission and vision"
                 ></img>
@@ -320,7 +313,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_5.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_5.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for minimum logo space"
                 ></img>
@@ -329,7 +322,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_6.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_6.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for minimum logo size"
                 ></img>
@@ -338,7 +331,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_10.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_10.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for color palette"
                 ></img>
@@ -347,7 +340,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_12.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_12.webp"
-                  className="aspect-16/9 border-floyd-black col-span-1 h-fit w-fit border-8 object-cover"
+                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for typography"
                 ></img>
@@ -395,7 +388,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_14.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_14.webp"
-                  className="aspect-16/9 border-floyd-black h-full w-full border-8 object-cover object-bottom 2xl:col-span-4"
+                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4"
                   ref={magaraMainBannerRef}
                   onLoad={() => ScrollTrigger.refresh()}
                   loading="lazy"
@@ -406,7 +399,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_15.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_15.webp"
-                  className="aspect-16/9 border-floyd-black h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   loading="lazy"
                   alt="Tripie Design Bible page for social media guidelines about Video content"
                 ></img>
@@ -415,7 +408,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_16.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_16.webp"
-                  className="aspect-16/9 border-floyd-black h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   loading="lazy"
                   alt="Tripie Design Bible page for social media guidelines about Livestreams"
                 ></img>
@@ -424,7 +417,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_19.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_19.webp"
-                  className="aspect-16/9 border-floyd-black h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   ref={magaraFrontLastRowImagesRef}
                   loading="lazy"
                   alt="Tripie Design Bible page for mockup marketing materials"

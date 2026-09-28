@@ -10,8 +10,6 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
-import SlantedTitle from "@/SlantedTitle";
-
 import ProjectDetails from "@/ProjectDetails";
 
 import { useMediaQuery } from "react-responsive";
@@ -93,9 +91,6 @@ function Magara() {
   return (
     <>
       <main className="bg-floyd-white-pink flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
-        {/* Project title (slanted yellow bar) */}
-        <SlantedTitle bgColor={"bg-floyd-white-pink"}>MAGARA</SlantedTitle>
-
         {/* Project content */}
         <div className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col gap-y-24 p-8 xl:-mt-32 xl:p-16 2xl:-mt-12">
           {/* Front Section */}

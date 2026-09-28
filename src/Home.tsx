@@ -23,7 +23,14 @@ import { Link } from "react-router";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
 
-import CTA from "./CTA.tsx";
+import SlantedTitle from "./SlantedTitle.tsx";
+import Magara from "./projects/Magara.tsx";
+import Tripie from "./projects/Tripie.tsx";
+import Clavel from "./projects/Clavel.tsx";
+import Estrange from "./projects/Estrange.tsx";
+import Lynq from "./projects/Lynq.tsx";
+import Peerkada from "./projects/Peerkada.tsx";
+import ToLearn from "./projects/ToLearn.tsx";
 
 /* 
 AI: Vite's translation for react-fast-marquee import is broken,
@@ -386,6 +393,55 @@ function Home() {
             >
               <span className="translate-y-0.5">Book Consultation Now! </span>
             </Link>
+          </div>
+        </section>
+
+        <section className="bg-floyd-white border-floyd-black relative flex h-fit max-w-none justify-center overflow-clip border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+          <div className="flex h-full w-full max-w-480 flex-col items-center overflow-clip">
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle>MAGARA</SlantedTitle>
+              <Magara />
+            </div>
+
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle flipped longTitle>
+                TRIPIE
+                <br />
+                TRAVEL & TOURS
+              </SlantedTitle>
+              <Tripie />
+            </div>
+
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle>CLAVEL MEDIA</SlantedTitle>
+              <Clavel />
+            </div>
+
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle flipped longTitle>
+                ESTRANGE
+                <br />
+                STUDIOS
+              </SlantedTitle>
+              <Estrange />
+            </div>
+
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle>LYNQ MEDIA</SlantedTitle>
+              <Lynq />
+            </div>
+
+            <div className="relative h-fit w-full overflow-clip">
+              <SlantedTitle flipped className="absolute">
+                PEERKADA
+              </SlantedTitle>
+              <Peerkada />
+            </div>
+
+            <div className="h-fit w-full overflow-clip">
+              <SlantedTitle>TOLEARN</SlantedTitle>
+              <ToLearn />
+            </div>
           </div>
         </section>
       </main>

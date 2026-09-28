@@ -7,7 +7,6 @@ import "react-photo-view/dist/react-photo-view.css";
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import SlantedTitle from "@/SlantedTitle";
 import StreamableEmbed from "@/StreamableEmbed";
 gsap.registerPlugin(useGSAP, ScrollTrigger);
 
@@ -72,13 +71,6 @@ function Estrange() {
   return (
     <>
       <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
-        {/* Project title (slanted yellow bar) */}
-        <SlantedTitle bgColor="bg-floyd-white" longTitle={true} flipped={true}>
-          ESTRANGE
-          <br />
-          STUDIOS
-        </SlantedTitle>
-
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col items-center p-8 xl:-mt-32 xl:p-16 2xl:-mt-12">
           {/* Front Section */}

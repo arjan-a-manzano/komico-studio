@@ -2,7 +2,6 @@ import "../index.css";
 
 import "react-photo-view/dist/react-photo-view.css";
 
-import SlantedTitle from "@/SlantedTitle";
 import ProjectDetails from "@/ProjectDetails";
 
 import {
@@ -44,9 +43,6 @@ function Clavel() {
   return (
     <>
       <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
-        {/* Project title (slanted yellow bar) */}
-        <SlantedTitle bgColor="bg-floyd-white">LYNQ MEDIA</SlantedTitle>
-
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-fit max-w-[1920px] flex-col justify-center p-8 xl:p-16 xl:pb-8">
           {/* Front Section */}
