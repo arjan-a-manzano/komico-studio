@@ -9,6 +9,8 @@ import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 import NavbarLargeScreen from "./NavbarLargeScreen.tsx";
+import NavbarPhone from "./NavbarPhone.tsx";
+
 import Footer from "./Footer.tsx";
 
 // import { cn } from "@/lib/utils";
@@ -16,7 +18,11 @@ import Footer from "./Footer.tsx";
 // import { PhotoProvider, PhotoView } from "react-photo-view";
 
 // import { Link } from "react-router";
-import NavbarPhone from "./NavbarPhone.tsx";
+
+import { Link } from "react-router";
+import { cn } from "@/lib/utils";
+import { buttonVariants } from "@/components/ui/button";
+
 import CTA from "./CTA.tsx";
 
 /* 
@@ -134,11 +140,12 @@ function Home() {
         HERO BANNER
         */}
         <section className="relative h-fit w-full">
-          <div className="bg-floyd-blue flex h-fit w-full justify-center overflow-clip before:pointer-events-none before:absolute before:inset-0 before:z-4 before:bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] before:bg-top before:bg-repeat before:mix-blend-multiply">
+          <div className="bg-floyd-blue flex h-fit w-full justify-center overflow-clip">
+            {/* before:pointer-events-none before:absolute before:inset-0 before:z-4 before:bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] before:bg-top before:bg-repeat before:mix-blend-multiply */}
             <div className="relative flex h-dvh w-dvw items-end justify-center overflow-x-clip md:max-h-320 md:min-h-200 xl:h-dvh xl:max-h-270 xl:max-w-[1920px] xl:items-start">
               {/* Desktop background */}
               <img
-                src="/assets/Floyd_Hero_Desktop.webp"
+                src="/assets/Hero/Komico_Hero_BG_Desktop.webp"
                 className="hidden aspect-16/9 h-full w-full object-cover object-[center_left] xl:block"
                 loading="eager"
               ></img>
@@ -156,6 +163,45 @@ function Home() {
                 className="hidden aspect-square h-full w-full object-cover object-center md:inline xl:hidden"
                 loading="eager"
               ></img>
+
+              <div className="absolute grid h-full w-full grid-cols-2 grid-rows-1 place-items-center">
+                <div className="col-start-1 flex h-full w-full max-w-lg flex-col justify-center">
+                  <h1 className="floyd-text-shadow-floyd-black text-floyd-white font-header text-7xl font-bold">
+                    <span className="inline-block -rotate-4">Creativity</span>
+                    <br />
+                    <span className="bg-floyd-yellow mb-10 px-4 pt-3 pb-1 text-4xl">
+                      with
+                    </span>
+                    <br />
+                    <span className="mt-4 inline-block rotate-1">
+                      Character
+                    </span>
+                  </h1>
+
+                  <div className="bg-floyd-white mt-8 h-fit w-fit p-4 drop-shadow-[6px_6px_0px_var(--color-floyd-black)]">
+                    <p className="text-lg">
+                      Crafting standout brand identities, digital experiences,
+                      and marketing assets designed to scale your business.
+                    </p>
+                  </div>
+
+                  <Link
+                    to="/contact"
+                    className={cn(
+                      buttonVariants({ variant: "default", size: "lg" }),
+                      "bg-floyd-yellow font-header border-floyd-black hover:border-floyd-yellow hover:bg-floyd-black hover:text-floyd-yellow mt-16 h-12 w-42 translate-y-0.5 rounded-full border-4 text-lg drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out",
+                    )}
+                  >
+                    <span className="translate-y-0.5">Contact me</span>
+                  </Link>
+                </div>
+
+                <img
+                  src="/assets/Komico_Logos/Komico_Icon_Halftone.webp"
+                  className="col-start-2 aspect-1661/1590 h-1/2"
+                  loading="eager"
+                ></img>
+              </div>
 
               {/*
               WORK EXPERIENCE
