@@ -300,8 +300,94 @@ function Home() {
           </div>
         </section>
 
-        {/* CTAs */}
-        <CTA />
+        <section className="bg-floyd-white prose prose-lg flex h-fit max-w-none flex-col items-center justify-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-16">
+          <div className="h-full max-w-4xl">
+            <h1 className="font-header text-floyd-blue floyd-text-shadow-floyd-yellow mt-4 text-center">
+              Stop Scrolling & Start Scaling
+            </h1>
+
+            <p className="text-floyd-white text-center leading-normal">
+              We build loud, high-converting digital ecosystems. Scroll-stopping
+              visual identities, viral short-form hooks, and ad campaigns
+              engineered to dominate your market.
+            </p>
+          </div>
+
+          <div className="mt-12 mb-24 grid h-full w-full max-w-6xl grid-cols-[11fr_12fr_11fr] place-items-center gap-8">
+            <div className="bg-floyd-yellow border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
+                Komico Basic
+              </h3>
+              <h2 className="font-header text-floyd-pink text-5xl">
+                <span className="floyd-text-shadow-floyd-black">₱19,999</span>
+                <br />
+                <span className="text-floyd-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-floyd-black leading-normal">
+                From scratch or refining your entire visual branding with bold,
+                strategic design. We craft cohesive identities that make your
+                business stand out and leave a lasting impression.
+              </p>
+            </div>
+            <div className="bg-floyd-yellow border-floyd-black h-[110%] w-full rounded-2xl border-8 p-4">
+              <div className="bg-floyd-pink border-floyd-black h-fit w-fit rounded-xl border-4 px-4 py-1 drop-shadow-[2px_2px_0px_var(--color-floyd-black)]">
+                <p className="text-floyd-black mt-0 mb-0 font-bold">
+                  Recommended
+                </p>
+              </div>
+              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
+                Komico Pro
+              </h3>
+              <h2 className="font-header text-floyd-pink text-5xl">
+                <span className="floyd-text-shadow-floyd-black">₱34,999</span>
+                <br />
+                <span className="text-floyd-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-floyd-black leading-normal">
+                From scratch or refining your entire visual branding with bold,
+                strategic design. We craft cohesive identities that make your
+                business stand out and leave a lasting impression.
+              </p>
+            </div>
+            <div className="bg-floyd-yellow border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
+                Komico Elite
+              </h3>
+              <h2 className="font-header text-floyd-pink text-5xl">
+                <span className="floyd-text-shadow-floyd-black">₱49,999</span>
+                <br />
+                <span className="text-floyd-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-floyd-black leading-normal">
+                From scratch or refining your entire visual branding with bold,
+                strategic design. We craft cohesive identities that make your
+                business stand out and leave a lasting impression.
+              </p>
+            </div>
+          </div>
+
+          <div className="bg-floyd-blue flex h-full w-full max-w-6xl flex-row items-center justify-center gap-6 rounded-2xl bg-top p-8">
+            {/* bg-[url(/assets/Textures/Texture_Content_Purple.webp)] bg-size-[100%_auto] */}
+            <h3 className="font-header text-floyd-yellow floyd-text-shadow-floyd-black mt-0 mb-0 translate-y-1.5 text-center text-4xl lg:text-left">
+              Ready to Build Something Loud?
+            </h3>
+            <Link
+              to="/"
+              className={cn(
+                buttonVariants({ variant: "default", size: "lg" }),
+                "bg-floyd-yellow font-header border-floyd-black hover:border-floyd-yellow hover:bg-floyd-black hover:text-floyd-yellow h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg no-underline! drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out",
+              )}
+            >
+              <span className="translate-y-0.5">Book Consultation Now! </span>
+            </Link>
+          </div>
+        </section>
       </main>
 
       <Footer className="mb-20 md:mb-0" />
