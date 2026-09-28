@@ -254,7 +254,7 @@ function Home() {
             </p>
 
             <div className="mt-12 grid h-full w-full grid-cols-2 gap-8">
-              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
                 <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
                   Complete Brand Identity Building
                 </h2>
@@ -264,7 +264,7 @@ function Home() {
                   your business stand out and leave a lasting impression.
                 </p>
               </div>
-              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
                 <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
                   Social Media & Short-Form Reels
                 </h2>
@@ -274,7 +274,7 @@ function Home() {
                   to engage your audience and build powerful brand awareness.
                 </p>
               </div>
-              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
                 <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
                   Targeted Meta Advertising
                 </h2>
@@ -285,7 +285,7 @@ function Home() {
                   business.
                 </p>
               </div>
-              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
                 <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
                   Custom Web & System Development
                 </h2>
