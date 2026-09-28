@@ -189,10 +189,10 @@ function Home() {
                     to="/contact"
                     className={cn(
                       buttonVariants({ variant: "default", size: "lg" }),
-                      "bg-floyd-yellow font-header border-floyd-black hover:border-floyd-yellow hover:bg-floyd-black hover:text-floyd-yellow mt-16 h-12 w-42 translate-y-0.5 rounded-full border-4 text-lg drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out",
+                      "bg-floyd-pink font-header border-floyd-black hover:border-floyd-pink hover:bg-floyd-black hover:text-floyd-pink text-floyd-black mt-16 h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out hover:drop-shadow-[4px_4px_0px_var(--color-floyd-pink)]",
                     )}
                   >
-                    <span className="translate-y-0.5">Contact me</span>
+                    <span className="translate-y-0.5">Book a Consultation</span>
                   </Link>
                 </div>
 
