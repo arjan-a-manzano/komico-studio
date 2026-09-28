@@ -241,7 +241,64 @@ function Home() {
         {/* 
         INTRO
         */}
-        <section className="bg-floyd-white-bright border-floyd-black flex h-240 justify-center border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top"></section>
+        <section className="bg-floyd-white border-floyd-black prose prose-lg flex h-fit max-w-none justify-center border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-16">
+          <div className="h-full max-w-4xl">
+            <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-blue mt-4 text-center">
+              Upgrade Your Digital Presence <br /> to Scale Your Business
+            </h1>
+
+            <p className="text-center leading-normal">
+              We build cohesive brand identities, launch high-converting Meta
+              ads, plus develop custom web systems—everything required to help
+              your business stand out.
+            </p>
+
+            <div className="mt-12 grid h-full w-full grid-cols-2 gap-8">
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+                  Complete Brand Identity Building
+                </h2>
+                <p className="text-floyd-white leading-normal">
+                  From scratch or refining your entire visual branding with
+                  bold, strategic design. We craft cohesive identities that make
+                  your business stand out and leave a lasting impression.
+                </p>
+              </div>
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+                  Social Media & Short-Form Reels
+                </h2>
+                <p className="text-floyd-white leading-normal">
+                  Upgrading your digital presence with eye-catching posts and
+                  dynamic, fast-paced videos. We handle the content and strategy
+                  to engage your audience and build powerful brand awareness.
+                </p>
+              </div>
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+                  Targeted Meta Advertising
+                </h2>
+                <p className="text-floyd-white leading-normal">
+                  Deploying high-converting ad campaigns across Facebook and
+                  Instagram. We leverage data-driven strategies to reach your
+                  exact target market and consistently drive new clients to your
+                  business.
+                </p>
+              </div>
+              <div className="bg-floyd-purple border-floyd-black h-full w-full rounded-2xl border-8 p-4">
+                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+                  Custom Web & System Development
+                </h2>
+                <p className="text-floyd-white leading-normal">
+                  We create custom websites and the tailored systems needed to
+                  run your business seamlessly. We deliver smart tech solutions
+                  that provide a flawless user experience and scale with your
+                  growth.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
 
         {/* CTAs */}
         <CTA />
