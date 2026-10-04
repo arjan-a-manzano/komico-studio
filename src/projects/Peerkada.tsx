@@ -68,20 +68,20 @@ function Peerkada() {
   return (
     <>
       <main
-        className="bg-floyd-white relative flex w-full flex-col items-center"
+        className="bg-komico-white relative flex w-full flex-col items-center"
         style={{ height: `${peerkadaContentSize.height}px` }}
       >
         {/* Project content */}
         <div
-          className="bg-floyd-white absolute z-0 flex w-full max-w-[1920px] flex-col items-center"
+          className="bg-komico-white absolute z-0 flex w-full max-w-[1920px] flex-col items-center"
           ref={peerkadaContentRef}
         >
           {/* Full Screen Video */}
           <section className="relative flex h-270 w-full max-w-[1920px] items-center overflow-clip 2xl:h-[calc(100dvh-var(--spacing)*20)]">
-            <div className="bg-floyd-yellow/25 absolute z-1 h-270 w-screen xl:h-540"></div>
+            <div className="bg-komico-yellow/25 absolute z-1 h-270 w-screen xl:h-540"></div>
 
-            <div className="bg-floyd-white absolute bottom-0 z-2 flex h-fit w-screen max-w-full flex-col-reverse items-center gap-8 p-8 2xl:flex-row 2xl:items-end 2xl:justify-between 2xl:gap-0 2xl:bg-transparent">
-              <div className="bg-floyd-white prose prose-lg prose-neutral 2xl:border-floyd-black h-fit w-full bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[250%_auto] bg-top 2xl:w-100 2xl:border-8 2xl:p-4">
+            <div className="bg-komico-white absolute bottom-0 z-2 flex h-fit w-screen max-w-full flex-col-reverse items-center gap-8 p-8 2xl:flex-row 2xl:items-end 2xl:justify-between 2xl:gap-0 2xl:bg-transparent">
+              <div className="bg-komico-white prose prose-lg prose-neutral 2xl:border-komico-black h-fit w-full bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[250%_auto] bg-top 2xl:w-100 2xl:border-8 2xl:p-4">
                 <p>
                   <strong>Peerkada</strong> is a student-led mental health
                   support club for students in CIIT SHS that promotes mental
@@ -89,9 +89,8 @@ function Peerkada() {
                 </p>
               </div>
               <ProjectDetails
-                projectType="School Organization"
-                role="Marketing Head"
-                tools={["photoshop", "illustrator", "canva", "framer"]}
+                projectType="Student Organization & Non-Profit Advocacy"
+                servicesProvided="Complete Brand Identity, Strategic Marketing Management, High-Impact Digital Advertisements, Social Media Production, & Web Development"
               />
             </div>
 
@@ -111,7 +110,7 @@ function Peerkada() {
 
           {/* Commemorations */}
           <section>
-            <div className="bg-floyd-black grid h-fit w-full gap-x-2 gap-y-4 bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 pt-8 md:grid-cols-2 xl:grid-cols-4 xl:px-16 xl:pt-16 2xl:grid-cols-4 2xl:grid-rows-1 2xl:gap-y-0">
+            <div className="bg-komico-black grid h-fit w-full gap-x-2 gap-y-4 bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 pt-8 md:grid-cols-2 xl:grid-cols-4 xl:px-16 xl:pt-16 2xl:grid-cols-4 2xl:grid-rows-1 2xl:gap-y-0">
               <PhotoProvider>
                 <div className="col-span-1 h-full w-full">
                   <PhotoView src="/assets/Peerkada/Peerkada_SPM_1.jpg">
@@ -159,16 +158,20 @@ function Peerkada() {
               </PhotoProvider>
             </div>
 
-            <div className="bg-floyd-black prose prose-lg prose-neutral-inverse flex h-fit w-full max-w-none justify-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 py-16 xl:px-16 xl:py-14">
-              <p className="text-floyd-white 2xl:w-1/2">
-                As the Marketing Head, I was responsible for developing the
-                organization's branding and creating engaging digital content
-                for social media and promotional campaigns.
+            <div className="bg-komico-black prose prose-lg prose-neutral-inverse flex h-fit w-full max-w-none justify-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 py-16 xl:px-16 xl:py-14">
+              <p className="text-komico-white 2xl:w-1/2">
+                School-led mental health campaigns often struggle to cut through
+                daily student distractions and convey sensitive, impactful
+                messages with modern visual appeal. To elevate its reach and
+                engagement across campus and online platforms,{" "}
+                <strong>Komiko Studio</strong> partnered with{" "}
+                <strong>Peerkada</strong> to build a vibrant visual identity and
+                comprehensive digital marketing framework.
               </p>
             </div>
 
             {/* Event Poster Images */}
-            <div className="bg-floyd-black grid h-fit w-full gap-4 bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 pb-8 md:grid-cols-2 xl:px-16 xl:pb-16 2xl:grid-cols-4 2xl:grid-rows-[auto_auto] 2xl:gap-2">
+            <div className="bg-komico-black grid h-fit w-full gap-4 bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top px-8 pb-8 md:grid-cols-2 xl:px-16 xl:pb-16 2xl:grid-cols-4 2xl:grid-rows-[auto_auto] 2xl:gap-2">
               <PhotoProvider>
                 <div className="col-span-1 h-full w-full">
                   <PhotoView src="/assets/Peerkada/Peerkada_Runway_1.JPG">
@@ -263,7 +266,7 @@ function Peerkada() {
 
           <section className="grid h-full w-full grid-cols-1 gap-x-4 gap-y-4 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 md:grid-cols-2 xl:p-16 2xl:grid-cols-[1fr_1fr_25%] 2xl:grid-rows-[auto_auto] 2xl:gap-x-16">
             {/* Event Details Images */}
-            <div className="*:border-floyd-black col-span-full grid grid-cols-subgrid gap-4 *:border-8 2xl:col-span-2 2xl:col-start-1 2xl:row-span-2 2xl:grid-rows-subgrid">
+            <div className="*:border-komico-black col-span-full grid grid-cols-subgrid gap-4 *:border-8 2xl:col-span-2 2xl:col-start-1 2xl:row-span-2 2xl:grid-rows-subgrid">
               <PhotoProvider>
                 <div className="flex h-full w-full 2xl:row-start-1">
                   <PhotoView src="/assets/Peerkada/Peerkada_Runway_2.JPG">
@@ -331,13 +334,14 @@ function Peerkada() {
                   className="prose prose-lg prose-pink-ink my-8 flex w-full flex-col xl:my-0 2xl:overflow-y-clip"
                   ref={magaraIdeaTextRef}
                 >
-                  <h1 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-6xl tracking-wide 2xl:mt-2">
+                  <h1 className="font-header komico-text-shadow-komico-black text-komico-yellow text-6xl tracking-wide 2xl:mt-2">
                     The Result
                   </h1>
                   <p className="mt-0">
-                    I designed visual materials that strengthened Peerkada's
-                    identity, increased student engagement, and effectively
-                    communicated the organization's programs and events.
+                    Komico Studio successfully designed visual materials that
+                    strengthened Peerkada's identity, increased student
+                    engagement, and effectively communicated the organization's
+                    programs and events.
                   </p>
                 </div>
               </div>
@@ -345,8 +349,8 @@ function Peerkada() {
           </section>
 
           {/* Portfolio Website Section */}
-          <section className="bg-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
-            <h1 className="font-header text-floyd-white mt-12.5 mb-13.5 text-6xl">
+          <section className="bg-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+            <h1 className="font-header text-komico-white mt-12.5 mb-13.5 text-6xl">
               Portfolio Website
             </h1>
 

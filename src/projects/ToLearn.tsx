@@ -8,15 +8,14 @@ import ProjectDetails from "@/ProjectDetails";
 function ToLearn() {
   return (
     <>
-      <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+      <main className="bg-komico-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col p-8 xl:p-16">
           {/* Front Section */}
           <div className="grid h-full w-full grid-cols-1 gap-y-4 xl:grid-cols-[25%_1fr_1fr_1fr_1fr] xl:gap-x-24">
             <ProjectDetails
-              projectType="Student Startup"
-              role="Founder"
-              tools={["photoshop", "illustrator", "canva", "figma", "framer"]}
+              projectType="Educational Technology Platform & Mobile Product"
+              servicesProvided="Complete Brand Identity, Web & Platform Development, Graphic Design, High-Impact Advertisements, & Strategic Marketing Management"
               className="justify-self-center xl:col-span-full xl:justify-self-end"
             />
 
@@ -33,6 +32,14 @@ function ToLearn() {
                   efficient. The platform aims to bridge the gap between
                   students seeking academic support and educators looking to
                   share their expertise through a seamless digital experience.
+                  <br />
+                  <br />
+                  EdTech platforms often struggle to engage students if the
+                  digital experience and branding feel overly academic or
+                  complex. To overcome this, <strong>Komiko Studio</strong>{" "}
+                  partnered with <strong>ToLearn</strong> to build a fresh
+                  visual identity and user-centric digital experience that
+                  positions tutoring as seamless, modern, and accessible.
                 </p>
               </div>
             </div>
@@ -43,7 +50,7 @@ function ToLearn() {
                 <PhotoView src="/assets/ToLearn/Branding/ToLearn_Billboard_Mockup.png">
                   <img
                     src="/assets/ToLearn/Branding/ToLearn_Billboard_Mockup.webp"
-                    className="border-floyd-black aspect-1999/1545 h-full w-full border-8"
+                    className="border-komico-black aspect-1999/1545 h-full w-full border-8"
                     loading="eager"
                     alt="Mockup of ToLearn's billboard"
                   ></img>
@@ -54,15 +61,15 @@ function ToLearn() {
         </section>
 
         {/* Brand Identity Section */}
-        <section className="bg-floyd-purple border-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center border-t-12 bg-[url(/assets/Textures/Texture_Content_Purple.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+        <section className="bg-komico-purple border-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center border-t-12 bg-[url(/assets/Textures/Texture_Content_Purple.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="mt-8 flex h-fit w-full max-w-none justify-center">
-            <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-black mb-13.5 text-6xl tracking-wide">
+            <h1 className="font-header text-komico-yellow komico-text-shadow-komico-black mb-13.5 text-6xl tracking-wide">
               Brand Identity
             </h1>
           </div>
 
           <PhotoProvider>
-            <div className="*:border-floyd-black grid h-full w-full grid-rows-[auto_auto] gap-4 *:border-8 md:grid-cols-2 xl:grid-cols-3">
+            <div className="*:border-komico-black grid h-full w-full grid-rows-[auto_auto] gap-4 *:border-8 md:grid-cols-2 xl:grid-cols-3">
               <PhotoView src="/assets/ToLearn/Branding/ToLearn_Bible_1.png">
                 <img
                   src="/assets/ToLearn/Branding/ToLearn_Bible_1.webp"
@@ -121,9 +128,9 @@ function ToLearn() {
         </section>
 
         {/* Collaterals Section */}
-        <section className="bg-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+        <section className="bg-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="mt-8 flex h-fit w-full max-w-none justify-center">
-            <h1 className="font-header text-floyd-white floyd-text-shadow-floyd-purple mb-13.5 text-6xl tracking-wide">
+            <h1 className="font-header text-komico-white komico-text-shadow-komico-purple mb-13.5 text-6xl tracking-wide">
               Collaterals
             </h1>
           </div>

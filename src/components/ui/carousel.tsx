@@ -119,7 +119,7 @@ function Carousel({
       <div
         onKeyDownCapture={handleKeyDown}
         className={cn("relative", className)}
-        role="region"
+        servicesProvided="region"
         aria-roledescription="carousel"
         data-slot="carousel"
         {...props}
@@ -156,7 +156,7 @@ function CarouselItem({ className, ...props }: React.ComponentProps<"div">) {
 
   return (
     <div
-      role="group"
+      servicesProvided="group"
       aria-roledescription="slide"
       data-slot="carousel-item"
       className={cn(

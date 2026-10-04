@@ -46,15 +46,14 @@ function Clavel() {
 
   return (
     <>
-      <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+      <main className="bg-komico-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-fit max-w-[1920px] flex-col justify-center p-8 xl:p-16">
           {/* Front Section */}
           <div className="grid h-full w-full max-w-300 grid-cols-1 gap-y-4 overflow-clip xl:grid-cols-2 xl:gap-x-16">
             <ProjectDetails
-              projectType="Multimedia Corporation"
-              role="Graphic Designer Intern"
-              tools={["photoshop", "premiere"]}
+              projectType="Multimedia Corporation / Agency Collaboration"
+              servicesProvided="Multimedia Design, Strategic Social Media Content Production, Graphic Design, & Digital Marketing Support"
               className="justify-self-center xl:col-span-full xl:mb-8"
             />
 
@@ -62,12 +61,12 @@ function Clavel() {
             <div className="row-span-1 my-8 flex h-full w-full flex-col items-center xl:col-span-1 xl:my-0 xl:items-start xl:justify-center">
               <div className="prose prose-lg prose-neutral flex h-fit w-full flex-col justify-center overflow-clip">
                 <p className="">
-                  <strong>Clavel Media</strong> is a creative media agency
-                  specializing in branding, graphic design, digital marketing,
-                  and content creation. As a Graphic Design Intern, I
-                  collaborated with the creative team to develop engaging visual
-                  assets for digital and print media, ensuring designs aligned
-                  with client branding and marketing objectives.
+                  In a fast-moving digital landscape, media agencies must
+                  constantly produce high-end visuals and culturally relevant
+                  content that grab attention across multiple platforms. To
+                  support this demand, <strong>Komiko Studio</strong>{" "}
+                  collaborated with <strong>Clavel</strong> to scale up creative
+                  asset production and execute high-impact social media layouts.
                 </p>
               </div>
             </div>
@@ -78,7 +77,7 @@ function Clavel() {
                 <PhotoView src="/assets/Clavel/Clavel_Main-Banner.jpg">
                   <img
                     src="/assets/Clavel/Clavel_Main-Banner.webp"
-                    className="border-floyd-black aspect-720/900 h-full w-full border-8"
+                    className="border-komico-black aspect-720/900 h-full w-full border-8"
                     loading="eager"
                     alt="Mockup of ToLearn's billboard"
                   ></img>
@@ -89,9 +88,9 @@ function Clavel() {
         </section>
 
         {/* Collaterals Section */}
-        <section className="bg-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+        <section className="bg-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="mt-8 mb-13.5 flex h-fit w-full max-w-none justify-center">
-            <h1 className="font-header text-floyd-white text-6xl tracking-wide">
+            <h1 className="font-header text-komico-white text-6xl tracking-wide">
               Carousel Posts
             </h1>
           </div>
@@ -116,14 +115,14 @@ function Clavel() {
                     ))}
                   </CarouselContent>
                   <CarouselPrevious
-                    className="bg-floyd-yellow border-floyd-black text-floyd-black disabled:bg-floyd-yellow/0 size-10.5 translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
+                    className="bg-komico-yellow border-komico-black text-komico-black disabled:bg-komico-yellow/0 size-10.5 translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
                     size="icon-lg"
                     variant="default"
                     strokeWidth={4}
                     aria-label="Previous carousel image"
                   />
                   <CarouselNext
-                    className="bg-floyd-yellow border-floyd-black text-floyd-black disabled:bg-floyd-yellow/0 size-10.5 -translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
+                    className="bg-komico-yellow border-komico-black text-komico-black disabled:bg-komico-yellow/0 size-10.5 -translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
                     size="icon-lg"
                     variant="default"
                     strokeWidth={4}
@@ -132,15 +131,6 @@ function Clavel() {
                 </Carousel>
               </div>
             ))}
-          </div>
-
-          <div className="prose prose-lg prose-neutral-inverse mt-8 flex max-w-none justify-center py-8 xl:mt-16 xl:py-0">
-            <p className="text-floyd-white lg:w-1/2">
-              During my internship, I gained hands-on experience in creating
-              social media graphics, marketing materials, and brand identity
-              assets while strengthening my skills in visual communication and
-              creative problem-solving.
-            </p>
           </div>
         </section>
       </main>

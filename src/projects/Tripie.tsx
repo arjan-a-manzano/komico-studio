@@ -163,16 +163,15 @@ function Tripie() {
           {/* Front Section */}
           <div className="relative grid h-full w-full max-w-200 grid-cols-4 grid-rows-[auto_auto_auto_auto] gap-x-4 gap-y-4 2xl:max-w-none 2xl:grid-cols-[1fr_1fr_1fr_1fr_465px] 2xl:grid-rows-[auto_auto] 2xl:gap-x-16">
             <ProjectDetails
-              tools={["photoshop", "illustrator", "premiere", "canva"]}
-              projectType="Business Organization"
-              role="Marketing Manager"
+              projectType="Business Organization / Full-Service Agency Support"
+              servicesProvided="Strategic Marketing Management, High-Impact Digital Advertisements, Brand Guidelines & Design Bible, Social Media Content Production (Carousels & Video Layouts), & Creative Direction"
               className="col-span-full col-start-1 row-start-1 justify-self-center 2xl:justify-self-start"
             />
 
             {/* Images */}
             {/* Intro Video */}
             <div
-              className="border-floyd-black col-span-full row-start-3 h-full w-full border-8 2xl:col-span-4 2xl:row-start-2"
+              className="border-komico-black col-span-full row-start-3 h-full w-full border-8 2xl:col-span-4 2xl:row-start-2"
               ref={magaraIdeaFirstImageRef}
               onLoad={() => ScrollTrigger.refresh()}
             >
@@ -181,7 +180,7 @@ function Tripie() {
 
             <div className="col-span-full row-start-4 grid h-full w-full grid-cols-1 gap-4 md:grid-cols-2 md:grid-rows-1 2xl:col-span-4 2xl:col-start-1 2xl:row-start-3">
               {/* Reel 1 */}
-              <div className="border-floyd-black flex aspect-9/16 h-full w-full border-8">
+              <div className="border-komico-black flex aspect-9/16 h-full w-full border-8">
                 <StreamableEmbed
                   videoId="m363bx"
                   className="h-[103%]! w-[103%]! -translate-x-1! -translate-y-2!"
@@ -190,7 +189,7 @@ function Tripie() {
 
               {/* Reel 2 */}
               <div
-                className="border-floyd-black flex aspect-9/16 h-full w-full border-8"
+                className="border-komico-black flex aspect-9/16 h-full w-full border-8"
                 ref={magaraIdeaLastRowImagesRef}
               >
                 <StreamableEmbed
@@ -234,17 +233,16 @@ function Tripie() {
         {/* Travel Carousel Posts Section */}
         <section className="flex h-fit w-full max-w-[1920px] flex-col items-center border-t-12 bg-[url(/assets/Textures/Texture_Content_Purple.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="mt-8 flex h-fit w-full max-w-none justify-center">
-            <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-black mb-13.5 text-6xl tracking-wide">
+            <h1 className="font-header text-komico-yellow komico-text-shadow-komico-black mb-13.5 text-6xl tracking-wide">
               Travel Carousel Posts
             </h1>
           </div>
 
-          {/* TODO: remove fixed height and use h-full */}
           <div className="grid h-full w-full gap-4 md:grid-cols-2 xl:grid-cols-3 xl:grid-rows-[auto_auto]">
             {iterableCarouselPostImages.map(([carouselPostSet, setLinks]) => (
               <div
                 key={carouselPostSet}
-                className="bg-floyd-pink border-floyd-black col-span-1 h-full w-full border-8"
+                className="bg-komico-pink border-komico-black col-span-1 h-full w-full border-8"
               >
                 <Carousel>
                   <CarouselContent>
@@ -263,14 +261,14 @@ function Tripie() {
                     ))}
                   </CarouselContent>
                   <CarouselPrevious
-                    className="bg-floyd-yellow border-floyd-black text-floyd-black disabled:bg-floyd-yellow/0 size-10.5 translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
+                    className="bg-komico-yellow border-komico-black text-komico-black disabled:bg-komico-yellow/0 size-10.5 translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
                     size="icon-lg"
                     variant="default"
                     strokeWidth={4}
                     aria-label="Previous carousel image"
                   />
                   <CarouselNext
-                    className="bg-floyd-yellow border-floyd-black text-floyd-black disabled:bg-floyd-yellow/0 size-10.5 -translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
+                    className="bg-komico-yellow border-komico-black text-komico-black disabled:bg-komico-yellow/0 size-10.5 -translate-x-16 border-3 drop-shadow-lg/38 active:scale-125 disabled:border-2"
                     size="icon-lg"
                     variant="default"
                     strokeWidth={4}
@@ -283,9 +281,9 @@ function Tripie() {
         </section>
 
         {/* Branding & Collaterals Section */}
-        <section className="border-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center border-y-12 bg-[url(/assets/Textures/Texture_Content_Pink.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+        <section className="border-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center border-y-12 bg-[url(/assets/Textures/Texture_Content_Pink.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="mt-8 flex h-fit w-fit max-w-none justify-center">
-            <h1 className="font-header text-floyd-white floyd-text-shadow-floyd-black mb-13.5 text-6xl tracking-wide">
+            <h1 className="font-header text-komico-white komico-text-shadow-komico-black mb-13.5 text-6xl tracking-wide">
               Branding & Collaterals
             </h1>
           </div>
@@ -295,7 +293,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_2.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_2.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for company overview"
                 ></img>
@@ -304,7 +302,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_3.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_3.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for company mission and vision"
                 ></img>
@@ -313,7 +311,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_5.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_5.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for minimum logo space"
                 ></img>
@@ -322,7 +320,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_6.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_6.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for minimum logo size"
                 ></img>
@@ -331,7 +329,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_10.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_10.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for color palette"
                 ></img>
@@ -340,7 +338,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_12.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_12.webp"
-                  className="border-floyd-black col-span-1 aspect-16/9 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-video h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Tripie Design Bible page for typography"
                 ></img>
@@ -365,19 +363,16 @@ function Tripie() {
                   className="prose prose-lg prose-pink-ink my-8 flex w-full flex-col overflow-y-clip xl:my-0"
                   ref={magaraFrontTextRef}
                 >
-                  <h3 className="text-floyd-black">
-                    As the Marketing Manager of Tripie Travel and Tours, I
-                    develop and execute marketing strategies to increase brand
-                    awareness and customer engagement.
-                  </h3>
-                  <p className="text-floyd-black">
-                    I oversee promotional campaigns, manage social media
-                    content, and lead the creative direction by designing
-                    marketing materials, creating reusable design templates, and
-                    maintaining brand consistency. I also review creative
-                    outputs, provide feedback and revisions, and collaborate
-                    with the team to deliver high-quality content that supports
-                    the company's marketing goals.
+                  <p className="text-komico-black">
+                    In the fast-paced travel industry, agencies often struggle
+                    to maintain visual consistency and ad performance across
+                    rapidly changing promotional campaigns for international
+                    destinations (such as Japan, Spain, China, Kenya, and
+                    Changsa). To solve this, <strong>Komiko Studio</strong>{" "}
+                    partnered <strong>with Tripie</strong> to overhaul its
+                    marketing presence and digital advertising, elevating
+                    everyday travel promotions into high-conversion campaigns
+                    and scroll-stopping digital content.
                   </p>
                 </div>
               </div>
@@ -388,7 +383,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_14.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_14.webp"
-                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4"
+                  className="border-komico-black aspect-video h-full w-full border-8 object-cover object-bottom 2xl:col-span-4"
                   ref={magaraMainBannerRef}
                   onLoad={() => ScrollTrigger.refresh()}
                   loading="lazy"
@@ -399,7 +394,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_15.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_15.webp"
-                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-komico-black aspect-video h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   loading="lazy"
                   alt="Tripie Design Bible page for social media guidelines about Video content"
                 ></img>
@@ -408,7 +403,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_16.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_16.webp"
-                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-komico-black aspect-video h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   loading="lazy"
                   alt="Tripie Design Bible page for social media guidelines about Livestreams"
                 ></img>
@@ -417,7 +412,7 @@ function Tripie() {
               <PhotoView src="/assets/Tripie/Tripie_Brand_Bible_19.png">
                 <img
                   src="/assets/Tripie/Tripie_Brand_Bible_19.webp"
-                  className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
+                  className="border-komico-black aspect-video h-full w-full border-8 object-cover object-bottom 2xl:col-span-4 2xl:col-start-2"
                   ref={magaraFrontLastRowImagesRef}
                   loading="lazy"
                   alt="Tripie Design Bible page for mockup marketing materials"

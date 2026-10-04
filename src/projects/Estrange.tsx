@@ -70,15 +70,14 @@ function Estrange() {
 
   return (
     <>
-      <main className="bg-floyd-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+      <main className="bg-komico-white flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
         {/* Project content */}
         <section className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col items-center p-8 xl:-mt-32 xl:p-16 2xl:-mt-12">
           {/* Front Section */}
           <div className="relative grid h-full w-full max-w-200 grid-cols-1 gap-x-16 gap-y-4 xl:max-w-none xl:grid-cols-[1fr_1fr_1fr_1fr_25%]">
             <ProjectDetails
-              tools={["photoshop", "illustrator", "premiere", "canva"]}
-              projectType="Startup Business"
-              role="Founder & Marketing Head"
+              projectType="Streetwear Apparel & E-Commerce Brand"
+              servicesProvided="Complete Brand Identity, Graphic Design, Marketing Campaigns, High-Impact Advertisements, & Social Media Management"
               className="col-span-full col-start-1 row-start-1 justify-self-center xl:justify-self-start"
             />
 
@@ -100,7 +99,7 @@ function Estrange() {
             </div>
 
             {/* Images */}
-            <div className="border-floyd-black flex h-full w-full border-8 xl:col-span-4 xl:col-start-1 xl:row-start-2">
+            <div className="border-komico-black flex h-full w-full border-8 xl:col-span-4 xl:col-start-1 xl:row-start-2">
               <StreamableEmbed
                 videoId="50lgnd"
                 aspectRatio={4 / 3}
@@ -114,7 +113,7 @@ function Estrange() {
 
         {/* Graphic Posters Section */}
         <section className="flex h-fit w-full max-w-[1920px] flex-col items-center bg-black bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] p-8 xl:p-16">
-          <h1 className="font-header text-floyd-white mt-12.5 mb-13.5 text-6xl">
+          <h1 className="font-header text-komico-white mt-12.5 mb-13.5 text-6xl">
             Graphic Posters
           </h1>
 
@@ -160,11 +159,11 @@ function Estrange() {
         </section>
 
         {/* Reels Section */}
-        <section className="bg-floyd-white flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+        <section className="bg-komico-white flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
           <div className="grid h-full w-full gap-x-4 gap-y-4 md:grid-cols-2 lg:grid-cols-3 2xl:grid-cols-[1fr_1fr_1fr_465px] 2xl:grid-rows-[auto_auto]">
             {/* Reels */}
             <div
-              className="border-floyd-black bg-floyd-black flex h-full w-full border-8 2xl:col-start-1 2xl:row-start-1"
+              className="border-komico-black bg-komico-black flex h-full w-full border-8 2xl:col-start-1 2xl:row-start-1"
               ref={magaraIdeaFirstImageRef}
               onLoad={() => ScrollTrigger.refresh()}
             >
@@ -177,7 +176,7 @@ function Estrange() {
               />
             </div>
 
-            <div className="border-floyd-black flex h-full w-full border-8 2xl:col-start-2 2xl:row-start-1">
+            <div className="border-komico-black flex h-full w-full border-8 2xl:col-start-2 2xl:row-start-1">
               <StreamableEmbed
                 videoId="rr5gy5"
                 aspectRatio={9 / 16}
@@ -187,7 +186,7 @@ function Estrange() {
               />
             </div>
 
-            <div className="border-floyd-black flex h-full w-full border-8 2xl:col-start-3 2xl:row-start-1">
+            <div className="border-komico-black flex h-full w-full border-8 2xl:col-start-3 2xl:row-start-1">
               <StreamableEmbed
                 videoId="3kktqa"
                 aspectRatio={9 / 16}
@@ -197,7 +196,7 @@ function Estrange() {
               />
             </div>
 
-            <div className="border-floyd-black flex h-full w-full border-8 2xl:col-start-1 2xl:row-start-2">
+            <div className="border-komico-black flex h-full w-full border-8 2xl:col-start-1 2xl:row-start-2">
               <StreamableEmbed
                 videoId="1j0ybt"
                 aspectRatio={9 / 16}
@@ -208,7 +207,7 @@ function Estrange() {
             </div>
 
             <div
-              className="border-floyd-black flex h-full w-full border-8 2xl:col-start-2 2xl:row-start-2"
+              className="border-komico-black flex h-full w-full border-8 2xl:col-start-2 2xl:row-start-2"
               ref={magaraIdeaLastRowImagesRef}
             >
               <StreamableEmbed
@@ -235,15 +234,18 @@ function Estrange() {
                   className="prose prose-lg prose-pink-ink my-8 flex w-full flex-col 2xl:my-0 2xl:overflow-y-clip"
                   ref={magaraIdeaTextRef}
                 >
-                  <h1 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-6xl tracking-wide 2xl:mt-1">
-                    My Vision
+                  <h1 className="font-header komico-text-shadow-komico-black text-komico-yellow text-6xl tracking-wide 2xl:mt-1">
+                    The Vision
                   </h1>
                   <p className="mt-0">
-                    As the Founder and Marketing Head of Estrange Studios, I
-                    lead the brand's creative and marketing direction by
-                    developing brand identity, designing apparel and promotional
-                    materials, planning marketing campaigns, and managing social
-                    media to build brand awareness and drive growth.
+                    In the competitive streetwear market, clothing brands need
+                    to cut through the digital noise with a strong visual
+                    identity and aggressive marketing to build a loyal
+                    community. To elevate its footprint,{" "}
+                    <strong>Komiko Studio</strong> partnered with{" "}
+                    <strong>Estrange Studios</strong> as a key client to build a
+                    comprehensive creative and advertising engine, transforming
+                    apparel drops into high-engagement cultural moments.
                   </p>
                 </div>
               </div>
@@ -252,8 +254,8 @@ function Estrange() {
         </section>
 
         {/* Store Website Section */}
-        <section className="bg-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
-          <h1 className="font-header text-floyd-white mt-12.5 mb-13.5 text-6xl">
+        <section className="bg-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+          <h1 className="font-header text-komico-white mt-12.5 mb-13.5 text-6xl">
             Store Website
           </h1>
 
@@ -262,7 +264,7 @@ function Estrange() {
               <PhotoView src="/assets/Estrange Studios/Estrange_Shop_1.png">
                 <img
                   src="/assets/Estrange Studios/Estrange_Shop_1.webp"
-                  className="col-span-1 aspect-16/9 h-full w-full object-cover"
+                  className="col-span-1 aspect-video h-full w-full object-cover"
                   loading="lazy"
                   alt="Homepage of Estrange's store website"
                 ></img>
@@ -271,7 +273,7 @@ function Estrange() {
               <PhotoView src="/assets/Estrange Studios/Estrange_Shop_2.png">
                 <img
                   src="/assets/Estrange Studios/Estrange_Shop_2.webp"
-                  className="col-span-1 aspect-16/9 h-full w-full object-cover"
+                  className="col-span-1 aspect-video h-full w-full object-cover"
                   loading="lazy"
                   alt="Product page of Estrange's store website"
                 ></img>

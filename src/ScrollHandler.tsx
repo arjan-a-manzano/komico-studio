@@ -1,7 +1,9 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router";
+import { gsap } from "gsap";
+import { ScrollToPlugin } from "gsap/ScrollToPlugin";
 
-// AI
+gsap.registerPlugin(ScrollToPlugin);
 
 interface ScrollHandlerProps {
   offset?: number;
@@ -11,22 +13,17 @@ export default function ScrollHandler({ offset = 0 }: ScrollHandlerProps) {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
-    // 1. If there's a hash, calculate position and apply offset
     if (hash) {
       const id = hash.replace("#", "");
 
-      const scrollToElement = (): boolean => {
+      const scrollToElement = () => {
         const element = document.getElementById(id);
         if (element) {
-          // Get the element's exact position down the page
-          const elementPosition =
-            element.getBoundingClientRect().top + window.scrollY;
-          // Subtract the custom height offset
-          const offsetPosition = elementPosition - offset;
-
-          window.scrollTo({
-            top: offsetPosition,
-            behavior: "smooth",
+          gsap.to(window, {
+            duration: 1.2,
+            scrollTo: { y: element, offsetY: offset },
+            ease: "power2.inOut",
+            overwrite: "auto",
           });
           return true;
         }
@@ -47,15 +44,15 @@ export default function ScrollHandler({ offset = 0 }: ScrollHandlerProps) {
       });
 
       return () => observer.disconnect();
-    }
-
-    // 2. No hash? Scroll to the absolute top
-    else {
-      window.scrollTo({
-        top: 0,
+    } else {
+      gsap.to(window, {
+        duration: 0.8,
+        scrollTo: { y: 0 },
+        ease: "power2.inOut",
+        overwrite: "auto",
       });
     }
-  }, [pathname, hash, offset]); // Added offset to dependency array
+  }, [pathname, hash, offset]);
 
   return null;
 }

@@ -4,7 +4,7 @@ import {
   PaperPlaneTiltIcon,
 } from "@phosphor-icons/react";
 
-import { Link, NavLink } from "react-router";
+import { Link, useLocation } from "react-router";
 
 import clsx from "clsx";
 
@@ -13,99 +13,98 @@ interface NavbarPhoneProps {
 }
 
 function NavbarPhone({ navbarVisible = true }: NavbarPhoneProps) {
-  const mobileActiveNavIconStyle = "fill-floyd-blue stroke-65 mb-2";
-  const mobileInactiveNavIconStyle = "fill-floyd-white stroke-50 mb-1";
+  const { pathname, hash } = useLocation();
+  const isHomeActive = pathname === "/" && (!hash || hash === "#");
+  const isProjectsActive = pathname === "/" && hash === "#magara";
+  const isContactActive = pathname === "/" && hash === "#contacts";
+
+  const mobileActiveNavIconStyle = "fill-komico-blue stroke-65 mb-2";
+  const mobileInactiveNavIconStyle = "fill-komico-white stroke-50 mb-1";
   const mobileBaseNavIconStyle =
-    "floyd-drop-shadow-floyd-black floyd-svg-stroke-color-floyd-black overflow-visible";
+    "komico-drop-shadow-komico-black komico-svg-stroke-color-komico-black overflow-visible";
   const mobileBaseNavLabelStyle = "text-lg";
-  const mobileInactiveNavLabelStyle = "text-floyd-black";
-  const mobileActiveNavLabelStyle = "text-floyd-blue font-extrabold";
+  const mobileInactiveNavLabelStyle = "text-komico-black";
+  const mobileActiveNavLabelStyle = "text-komico-blue font-extrabold";
 
   return (
     <>
       {navbarVisible && (
-        <header>
+        <header className="fixed top-4 left-1/2 z-50 -translate-x-1/2 md:hidden">
           <Link to="/">
             <img
-              className="fixed top-4 left-1/2 z-50 aspect-559/300 h-16 max-w-full -translate-x-1/2 drop-shadow-xl/38 md:hidden"
-              src="/assets/Floyd_Logos/Floyd-Logo_Solid_BW.webp"
-              alt="Floyd Escuadra Navbar Logo"
+              className="aspect-2378/3087 h-20 w-auto max-w-none drop-shadow-xl/38"
+              src="/assets/Komico_Logos/Komico_Logo_Stacked_Stroke.webp"
+              alt="Komico Studio Navbar Logo"
               loading="eager"
             ></img>
           </Link>
         </header>
       )}
 
-      <div className="bg-floyd-yellow border-floyd-black fixed bottom-0 z-50 flex h-20 w-screen items-end justify-center overflow-y-visible border-t-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[250%_auto] bg-top bg-no-repeat bg-blend-darken md:hidden">
+      <div className="bg-komico-yellow border-komico-black fixed bottom-0 z-50 flex h-20 w-screen items-end justify-center overflow-y-visible border-t-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[250%_auto] bg-top bg-no-repeat bg-blend-darken md:hidden">
         <nav className="grid h-fit w-full max-w-107.5 grid-cols-3 items-end overflow-y-visible p-2 [&>*>*]:flex [&>*>*]:h-1 [&>*>*]:w-full [&>*>*]:flex-col [&>*>*]:items-center [&>*>*]:justify-end">
-          <NavLink to="/">
-            {({ isActive }) => (
-              <div>
-                <HouseIcon
-                  size={isActive ? 60 : 52}
-                  weight="fill"
-                  className={clsx(`${mobileBaseNavIconStyle}`, {
-                    [`${mobileActiveNavIconStyle}`]: isActive,
-                    [`${mobileInactiveNavIconStyle}`]: !isActive,
-                  })}
-                />
-                <p
-                  className={clsx(`${mobileBaseNavLabelStyle}`, {
-                    [`${mobileActiveNavLabelStyle}`]: isActive,
-                    [`${mobileInactiveNavLabelStyle}`]: !isActive,
-                  })}
-                >
-                  Home
-                </p>
-              </div>
-            )}
-          </NavLink>
+          <Link to="/">
+            <div>
+              <HouseIcon
+                size={isHomeActive ? 60 : 52}
+                weight="fill"
+                className={clsx(`${mobileBaseNavIconStyle}`, {
+                  [`${mobileActiveNavIconStyle}`]: isHomeActive,
+                  [`${mobileInactiveNavIconStyle}`]: !isHomeActive,
+                })}
+              />
+              <p
+                className={clsx(`${mobileBaseNavLabelStyle}`, {
+                  [`${mobileActiveNavLabelStyle}`]: isHomeActive,
+                  [`${mobileInactiveNavLabelStyle}`]: !isHomeActive,
+                })}
+              >
+                Home
+              </p>
+            </div>
+          </Link>
 
-          <NavLink to="/projects">
-            {({ isActive }) => (
-              <div>
-                <BriefcaseIcon
-                  size={isActive ? 60 : 52}
-                  weight="fill"
-                  className={clsx(`${mobileBaseNavIconStyle}`, {
-                    [`${mobileActiveNavIconStyle}`]: isActive,
-                    [`${mobileInactiveNavIconStyle}`]: !isActive,
-                  })}
-                />
-                <p
-                  className={clsx(`${mobileBaseNavLabelStyle}`, {
-                    [`${mobileActiveNavLabelStyle}`]: isActive,
-                    [`${mobileInactiveNavLabelStyle}`]: !isActive,
-                  })}
-                >
-                  Portfolio
-                </p>
-              </div>
-            )}
-          </NavLink>
+          <Link to="/#magara">
+            <div>
+              <BriefcaseIcon
+                size={isProjectsActive ? 60 : 52}
+                weight="fill"
+                className={clsx(`${mobileBaseNavIconStyle}`, {
+                  [`${mobileActiveNavIconStyle}`]: isProjectsActive,
+                  [`${mobileInactiveNavIconStyle}`]: !isProjectsActive,
+                })}
+              />
+              <p
+                className={clsx(`${mobileBaseNavLabelStyle}`, {
+                  [`${mobileActiveNavLabelStyle}`]: isProjectsActive,
+                  [`${mobileInactiveNavLabelStyle}`]: !isProjectsActive,
+                })}
+              >
+                Projects
+              </p>
+            </div>
+          </Link>
 
-          <NavLink to="/contact">
-            {({ isActive }) => (
-              <div>
-                <PaperPlaneTiltIcon
-                  size={isActive ? 52 : 44}
-                  weight="fill"
-                  className={clsx(`${mobileBaseNavIconStyle}`, {
-                    [`${mobileActiveNavIconStyle}`]: isActive,
-                    [`${mobileInactiveNavIconStyle}`]: !isActive,
-                  })}
-                />
-                <p
-                  className={clsx(`${mobileBaseNavLabelStyle}`, {
-                    [`${mobileActiveNavLabelStyle}`]: isActive,
-                    [`${mobileInactiveNavLabelStyle}`]: !isActive,
-                  })}
-                >
-                  Contact
-                </p>
-              </div>
-            )}
-          </NavLink>
+          <Link to="/#contacts">
+            <div>
+              <PaperPlaneTiltIcon
+                size={isContactActive ? 52 : 44}
+                weight="fill"
+                className={clsx(`${mobileBaseNavIconStyle}`, {
+                  [`${mobileActiveNavIconStyle}`]: isContactActive,
+                  [`${mobileInactiveNavIconStyle}`]: !isContactActive,
+                })}
+              />
+              <p
+                className={clsx(`${mobileBaseNavLabelStyle}`, {
+                  [`${mobileActiveNavLabelStyle}`]: isContactActive,
+                  [`${mobileInactiveNavLabelStyle}`]: !isContactActive,
+                })}
+              >
+                Contact
+              </p>
+            </div>
+          </Link>
         </nav>
       </div>
     </>

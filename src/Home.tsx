@@ -1,5 +1,3 @@
-import { useRef } from "react";
-
 import "./index.css";
 
 import MarqueeImport from "react-fast-marquee";
@@ -13,12 +11,6 @@ import NavbarPhone from "./NavbarPhone.tsx";
 
 import Footer from "./Footer.tsx";
 
-// import { cn } from "@/lib/utils";
-// import { buttonVariants } from "@/components/ui/button";
-// import { PhotoProvider, PhotoView } from "react-photo-view";
-
-// import { Link } from "react-router";
-
 import { Link } from "react-router";
 import { cn } from "@/lib/utils";
 import { buttonVariants } from "@/components/ui/button";
@@ -31,6 +23,10 @@ import Estrange from "./projects/Estrange.tsx";
 import Lynq from "./projects/Lynq.tsx";
 import Peerkada from "./projects/Peerkada.tsx";
 import ToLearn from "./projects/ToLearn.tsx";
+
+import Contact from "./Contact.tsx";
+
+import PricingItem from "./PricingItem.tsx";
 
 /* 
 AI: Vite's translation for react-fast-marquee import is broken,
@@ -132,11 +128,11 @@ function Home() {
     <>
       <meta
         name="keywords"
-        content="graphic design, branding, web design, marketing, tech, portfolio, floyd escuadra, philippines, filipino, adobe, canva, design"
+        content="graphic design, branding, web design, marketing, tech, design"
       />
       <meta
         name="description"
-        content="I'm Floyd Escuadra, a first-year Business student at the University of Santo Tomas with a passion for creativity, marketing, and technology. With experience in graphic design, branding, website development, and application development, I enjoy building digital experiences that blend creativity with strategy."
+        content="Komico Studio crafts standout brand identities, digital experiences, and marketing assets designed to scale your business."
       />
 
       <NavbarLargeScreen></NavbarLargeScreen>
@@ -147,36 +143,35 @@ function Home() {
         HERO BANNER
         */}
         <section className="relative h-fit w-full">
-          <div className="bg-floyd-blue flex h-fit w-full justify-center overflow-clip">
-            {/* before:pointer-events-none before:absolute before:inset-0 before:z-4 before:bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] before:bg-top before:bg-repeat before:mix-blend-multiply */}
-            <div className="relative flex h-dvh w-dvw items-end justify-center overflow-x-clip md:max-h-320 md:min-h-200 xl:h-dvh xl:max-h-270 xl:max-w-[1920px] xl:items-start">
+          <div className="bg-komico-blue flex h-full w-full justify-center overflow-clip">
+            <div className="relative flex h-full w-full flex-col items-center justify-center overflow-x-clip md:max-h-320 md:min-h-200 xl:h-dvh xl:max-h-270 xl:max-w-[1920px] xl:items-start">
               {/* Desktop background */}
               <img
                 src="/assets/Hero/Komico_Hero_BG_Desktop.webp"
-                className="hidden aspect-16/9 h-full w-full object-cover object-[center_left] xl:block"
+                className="absolute z-0 hidden aspect-video h-full w-full object-cover object-[center_left] xl:block"
                 loading="eager"
               ></img>
 
               {/* Phone */}
               <img
-                src="/assets/Floyd_Hero_Phone.webp"
-                className="aspect-192/239 h-full w-full object-cover object-top md:hidden"
+                src="/assets/Hero/Komico_Hero_BG_Desktop.webp"
+                className="absolute z-0 aspect-video h-full w-full object-cover object-[center_left] md:hidden"
                 loading="eager"
               ></img>
 
               {/* Tablet */}
               <img
-                src="/assets/Floyd_Hero_Tablet.webp"
-                className="hidden aspect-square h-full w-full object-cover object-center md:inline xl:hidden"
+                src="/assets/Hero/Komico_Hero_BG_Desktop.webp"
+                className="absolute z-0 aspect-video h-full w-full object-cover object-[center_left] md:block xl:hidden"
                 loading="eager"
               ></img>
 
-              <div className="absolute grid h-full w-full grid-cols-2 grid-rows-1 place-items-center">
-                <div className="col-start-1 flex h-full w-full max-w-lg flex-col justify-center">
-                  <h1 className="floyd-text-shadow-floyd-black text-floyd-white font-header text-7xl font-bold">
+              <div className="grid h-fit w-fit max-w-96 grid-cols-1 grid-rows-[auto_auto] place-items-center px-8 pt-36 sm:px-0 xl:h-full xl:w-full xl:max-w-none xl:grid-cols-2 xl:grid-rows-1 xl:pt-0">
+                <div className="flex h-full w-full max-w-lg flex-col items-center xl:col-start-1 xl:items-start xl:justify-center">
+                  <h1 className="komico-text-shadow-komico-black text-komico-white font-header text-5xl font-bold sm:text-6xl xl:text-7xl">
                     <span className="inline-block -rotate-4">Creativity</span>
                     <br />
-                    <span className="bg-floyd-yellow mb-10 px-4 pt-3 pb-1 text-4xl">
+                    <span className="bg-komico-yellow mb-10 px-4 pt-3 pb-1 text-2xl sm:text-3xl xl:text-4xl">
                       with
                     </span>
                     <br />
@@ -185,7 +180,7 @@ function Home() {
                     </span>
                   </h1>
 
-                  <div className="bg-floyd-white mt-8 h-fit w-fit p-4 drop-shadow-[6px_6px_0px_var(--color-floyd-black)]">
+                  <div className="bg-komico-white mt-8 h-fit w-full p-4 drop-shadow-[6px_6px_0px_var(--color-komico-black)] xl:w-fit">
                     <p className="text-lg">
                       Crafting standout brand identities, digital experiences,
                       and marketing assets designed to scale your business.
@@ -193,10 +188,12 @@ function Home() {
                   </div>
 
                   <Link
-                    to="/contact"
+                    to="https://cal.com/komicostudio/30min"
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className={cn(
                       buttonVariants({ variant: "default", size: "lg" }),
-                      "bg-floyd-pink font-header border-floyd-black hover:border-floyd-pink hover:bg-floyd-black hover:text-floyd-pink text-floyd-black mt-16 h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out hover:drop-shadow-[4px_4px_0px_var(--color-floyd-pink)]",
+                      "bg-komico-pink font-header border-komico-black hover:border-komico-pink hover:bg-komico-black hover:text-komico-pink text-komico-black mt-16 h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg drop-shadow-[4px_4px_0px_var(--color-komico-black)] transition duration-250 ease-in-out hover:drop-shadow-[4px_4px_0px_var(--color-komico-pink)]",
                     )}
                   >
                     <span className="translate-y-0.5">Book a Consultation</span>
@@ -205,7 +202,7 @@ function Home() {
 
                 <img
                   src="/assets/Komico_Logos/Komico_Icon_Halftone.webp"
-                  className="col-start-2 aspect-1661/1590 h-1/2"
+                  className="z-0 mt-16 aspect-1661/1590 h-auto w-screen max-w-96 object-scale-down xl:col-start-2 xl:h-[64%] xl:max-w-none xl:translate-y-[clamp(-1.25rem,calc(18dvh-10.25rem),2rem)]"
                   loading="eager"
                 ></img>
               </div>
@@ -213,13 +210,42 @@ function Home() {
               {/*
               WORK EXPERIENCE
               */}
-              <section className="bg-floyd-yellow border-floyd-black absolute bottom-4 hidden h-fit w-max max-w-[102%] -rotate-1 justify-center border-y-8 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[100%_auto,_100%_auto] bg-top bg-no-repeat pt-2 bg-blend-darken lg:flex">
+              <section className="bg-komico-yellow border-komico-black absolute bottom-4 hidden h-fit w-max max-w-[102%] -rotate-1 justify-center border-y-8 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[100%_auto,100%_auto] bg-top bg-no-repeat pt-2 bg-blend-darken xl:flex">
                 <div className="flex h-full w-full flex-col">
                   {/* items-center */}
                   {/*
                   Heading text
                   */}
-                  <h2 className="font-header text-floyd-white floyd-text-shadow-floyd-black absolute -top-7 translate-x-12 text-center text-4xl">
+                  <h2 className="font-header text-komico-white komico-text-shadow-komico-black absolute -top-7 translate-x-12 text-center text-4xl">
+                    Our satisfied clients
+                  </h2>
+
+                  {/*
+                  Companies
+                  */}
+                  <div className="flex h-full max-w-full justify-center">
+                    <Marquee speed="200">
+                      {workExperienceLogos.map((logo, index) => (
+                        <img
+                          key={index}
+                          className={logo.className}
+                          src={logo.src}
+                          alt={logo.alt}
+                          loading="lazy"
+                        />
+                      ))}
+                    </Marquee>
+                  </div>
+                </div>
+              </section>
+
+              {/* Mobile Work Experience */}
+              <section className="bg-komico-yellow border-komico-black relative z-1 flex h-fit w-full justify-center border-t-8 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[100%_auto,100%_auto] bg-top bg-no-repeat bg-blend-darken xl:hidden">
+                <div className="flex h-full w-full flex-col items-center py-4 pt-8">
+                  {/*
+                    Heading text
+                    */}
+                  <h2 className="font-header text-komico-white komico-text-shadow-komico-black mt-0 mb-4 px-8 text-center text-4xl">
                     Our satisfied clients
                   </h2>
 
@@ -248,9 +274,9 @@ function Home() {
         {/* 
         INTRO
         */}
-        <section className="bg-floyd-white border-floyd-black prose prose-lg flex h-fit max-w-none justify-center border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-16">
-          <div className="h-full max-w-4xl">
-            <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-blue mt-4 text-center">
+        <section className="bg-komico-white border-komico-black prose prose-lg flex h-fit max-w-none justify-center border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 py-16 2xl:p-16">
+          <div className="h-full max-w-96 lg:max-w-4xl">
+            <h1 className="font-header text-komico-yellow komico-text-shadow-komico-blue text-center 2xl:mt-4">
               Upgrade Your Digital Presence <br /> to Scale Your Business
             </h1>
 
@@ -260,43 +286,43 @@ function Home() {
               your business stand out.
             </p>
 
-            <div className="mt-12 grid h-full w-full grid-cols-2 gap-8">
-              <div className="bg-floyd-blue border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
-                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+            <div className="mt-12 grid h-full w-full gap-8 lg:grid-cols-2">
+              <div className="bg-komico-blue border-komico-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-komico-black)]">
+                <h2 className="font-header komico-text-shadow-komico-black text-komico-yellow text-4xl">
                   Complete Brand Identity Building
                 </h2>
-                <p className="text-floyd-white leading-normal">
+                <p className="text-komico-white leading-normal">
                   From scratch or refining your entire visual branding with
                   bold, strategic design. We craft cohesive identities that make
                   your business stand out and leave a lasting impression.
                 </p>
               </div>
-              <div className="bg-floyd-blue border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
-                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+              <div className="bg-komico-blue border-komico-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-komico-black)]">
+                <h2 className="font-header komico-text-shadow-komico-black text-komico-yellow text-4xl">
                   Social Media & Short-Form Reels
                 </h2>
-                <p className="text-floyd-white leading-normal">
+                <p className="text-komico-white leading-normal">
                   Upgrading your digital presence with eye-catching posts and
                   dynamic, fast-paced videos. We handle the content and strategy
                   to engage your audience and build powerful brand awareness.
                 </p>
               </div>
-              <div className="bg-floyd-blue border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
-                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+              <div className="bg-komico-blue border-komico-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-komico-black)]">
+                <h2 className="font-header komico-text-shadow-komico-black text-komico-yellow text-4xl">
                   Targeted Meta Advertising
                 </h2>
-                <p className="text-floyd-white leading-normal">
+                <p className="text-komico-white leading-normal">
                   Deploying high-converting ad campaigns across Facebook and
                   Instagram. We leverage data-driven strategies to reach your
                   exact target market and consistently drive new clients to your
                   business.
                 </p>
               </div>
-              <div className="bg-floyd-blue border-floyd-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-floyd-black)]">
-                <h2 className="font-header floyd-text-shadow-floyd-black text-floyd-yellow text-4xl">
+              <div className="bg-komico-blue border-komico-black h-full w-full rounded-2xl border-8 p-4 drop-shadow-[4px_4px_0px_var(--color-komico-black)]">
+                <h2 className="font-header komico-text-shadow-komico-black text-komico-yellow text-4xl">
                   Custom Web & System Development
                 </h2>
-                <p className="text-floyd-white leading-normal">
+                <p className="text-komico-white leading-normal">
                   We create custom websites and the tailored systems needed to
                   run your business seamlessly. We deliver smart tech solutions
                   that provide a flawless user experience and scale with your
@@ -307,96 +333,7 @@ function Home() {
           </div>
         </section>
 
-        <section className="bg-floyd-white prose prose-lg flex h-fit max-w-none flex-col items-center justify-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-16">
-          <div className="h-full max-w-4xl">
-            <h1 className="font-header text-floyd-blue floyd-text-shadow-floyd-yellow mt-4 text-center">
-              Stop Scrolling & Start Scaling
-            </h1>
-
-            <p className="text-floyd-white text-center leading-normal">
-              We build loud, high-converting digital ecosystems. Scroll-stopping
-              visual identities, viral short-form hooks, and ad campaigns
-              engineered to dominate your market.
-            </p>
-          </div>
-
-          <div className="mt-12 mb-24 grid h-full w-full max-w-6xl grid-cols-[11fr_12fr_11fr] place-items-center gap-8">
-            <div className="bg-floyd-yellow border-floyd-black h-full w-full rounded-2xl border-8 p-4">
-              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
-                Komico Basic
-              </h3>
-              <h2 className="font-header text-floyd-pink text-5xl">
-                <span className="floyd-text-shadow-floyd-black">₱19,999</span>
-                <br />
-                <span className="text-floyd-black font-sans text-xl font-semibold">
-                  /month
-                </span>
-              </h2>
-              <p className="text-floyd-black leading-normal">
-                From scratch or refining your entire visual branding with bold,
-                strategic design. We craft cohesive identities that make your
-                business stand out and leave a lasting impression.
-              </p>
-            </div>
-            <div className="bg-floyd-yellow border-floyd-black h-[110%] w-full rounded-2xl border-8 p-4">
-              <div className="bg-floyd-pink border-floyd-black h-fit w-fit rounded-xl border-4 px-4 py-1 drop-shadow-[2px_2px_0px_var(--color-floyd-black)]">
-                <p className="text-floyd-black mt-0 mb-0 font-bold">
-                  Recommended
-                </p>
-              </div>
-              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
-                Komico Pro
-              </h3>
-              <h2 className="font-header text-floyd-pink text-5xl">
-                <span className="floyd-text-shadow-floyd-black">₱34,999</span>
-                <br />
-                <span className="text-floyd-black font-sans text-xl font-semibold">
-                  /month
-                </span>
-              </h2>
-              <p className="text-floyd-black leading-normal">
-                From scratch or refining your entire visual branding with bold,
-                strategic design. We craft cohesive identities that make your
-                business stand out and leave a lasting impression.
-              </p>
-            </div>
-            <div className="bg-floyd-yellow border-floyd-black h-full w-full rounded-2xl border-8 p-4">
-              <h3 className="text-floyd-white floyd-text-shadow-floyd-black text-3xl">
-                Komico Elite
-              </h3>
-              <h2 className="font-header text-floyd-pink text-5xl">
-                <span className="floyd-text-shadow-floyd-black">₱49,999</span>
-                <br />
-                <span className="text-floyd-black font-sans text-xl font-semibold">
-                  /month
-                </span>
-              </h2>
-              <p className="text-floyd-black leading-normal">
-                From scratch or refining your entire visual branding with bold,
-                strategic design. We craft cohesive identities that make your
-                business stand out and leave a lasting impression.
-              </p>
-            </div>
-          </div>
-
-          <div className="bg-floyd-blue flex h-full w-full max-w-6xl flex-row items-center justify-center gap-6 rounded-2xl bg-top p-8">
-            {/* bg-[url(/assets/Textures/Texture_Content_Purple.webp)] bg-size-[100%_auto] */}
-            <h3 className="font-header text-floyd-yellow floyd-text-shadow-floyd-black mt-0 mb-0 translate-y-1.5 text-center text-4xl lg:text-left">
-              Ready to Build Something Loud?
-            </h3>
-            <Link
-              to="/"
-              className={cn(
-                buttonVariants({ variant: "default", size: "lg" }),
-                "bg-floyd-yellow font-header border-floyd-black hover:border-floyd-yellow hover:bg-floyd-black hover:text-floyd-yellow h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg no-underline! drop-shadow-[4px_4px_0px_var(--color-floyd-black)] transition duration-250 ease-in-out",
-              )}
-            >
-              <span className="translate-y-0.5">Book Consultation Now! </span>
-            </Link>
-          </div>
-        </section>
-
-        <section className="bg-floyd-white border-floyd-black relative flex h-fit max-w-none justify-center overflow-clip border-y-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+        <section className="bg-komico-white border-komico-black relative flex h-fit max-w-none justify-center overflow-clip bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
           <div className="flex h-full w-full max-w-480 flex-col items-center overflow-clip">
             <div className="h-fit w-full overflow-clip">
               <SlantedTitle>MAGARA</SlantedTitle>
@@ -444,6 +381,129 @@ function Home() {
             </div>
           </div>
         </section>
+
+        <section className="bg-komico-white prose prose-lg flex h-fit max-w-none flex-col items-center justify-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 pt-16 2xl:p-16">
+          <div className="h-full max-w-96 lg:max-w-4xl">
+            <h1 className="font-header text-komico-blue komico-text-shadow-komico-yellow mt-4 text-center">
+              Stop Scrolling & Start Scaling
+            </h1>
+
+            <p className="text-komico-white text-center leading-normal">
+              We build loud, high-converting digital ecosystems. Scroll-stopping
+              visual identities, viral short-form hooks, and ad campaigns
+              engineered to dominate your market.
+            </p>
+          </div>
+
+          <div className="mt-12 mb-24 grid h-full w-full max-w-96 place-items-center gap-8 lg:max-w-6xl lg:grid-cols-[11fr_12fr_11fr]">
+            <div className="bg-komico-yellow border-komico-black h-fit w-full scale-95 rounded-2xl border-8 p-4 py-12 lg:scale-100">
+              <h3 className="text-komico-white komico-text-shadow-komico-black mt-0 text-3xl">
+                Komico Basic
+              </h3>
+              <h2 className="font-header text-komico-pink mb-12 text-5xl">
+                <span className="komico-text-shadow-komico-black">₱19,999</span>
+                <br />
+                <span className="text-komico-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-komico-black mb-4 leading-tight">
+                For businesses building their core identity
+              </p>
+              <p className="text-komico-black mb-2 leading-tight font-bold">
+                Includes:
+              </p>
+              <div className="grid w-full grid-cols-[auto_1fr] place-items-center gap-y-2">
+                <PricingItem>3 Google Maps RFID touchpoints</PricingItem>
+                <PricingItem>12 premium posts per month (3/week)</PricingItem>
+                <PricingItem>Bespoke brand identity playbook</PricingItem>
+                <PricingItem>Strategic engagement copywriting</PricingItem>
+              </div>
+            </div>
+            <div className="bg-komico-yellow border-komico-black h-full w-full rounded-2xl border-8 p-4 pb-12">
+              <div className="bg-komico-pink border-komico-black h-fit w-fit rounded-xl border-4 px-4 py-1 drop-shadow-[2px_2px_0px_var(--color-komico-black)]">
+                <p className="text-komico-black mt-0 mb-0 font-bold">
+                  Recommended
+                </p>
+              </div>
+              <h3 className="text-komico-white komico-text-shadow-komico-black mt-12 text-3xl">
+                Komico Pro
+              </h3>
+              <h2 className="font-header text-komico-pink mb-8 text-5xl">
+                <span className="komico-text-shadow-komico-black">₱34,999</span>
+                <br />
+                <span className="text-komico-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-komico-black mb-4 leading-tight">
+                For brands ready to scale conversions
+              </p>
+              <p className="text-komico-black mb-2 leading-tight font-bold">
+                Everything in Komico Basic, plus:
+              </p>
+              <div className="grid w-full grid-cols-[auto_1fr] place-items-center gap-y-2">
+                <PricingItem>
+                  4-6 algorithm-optimized short-form videos
+                </PricingItem>
+                <PricingItem>
+                  Campaign carousels for complex products
+                </PricingItem>
+                <PricingItem>Meta Ads management (setup & scaling)</PricingItem>
+                <PricingItem>Custom conversion landing page</PricingItem>
+                <PricingItem italic>
+                  Bonus: 3 months free web hosting
+                </PricingItem>
+              </div>
+            </div>
+            <div className="bg-komico-yellow border-komico-black h-fit w-full scale-95 rounded-2xl border-8 p-4 py-12 lg:scale-100">
+              <h3 className="text-komico-white komico-text-shadow-komico-black mt-0 text-3xl">
+                Komico Elite
+              </h3>
+              <h2 className="font-header text-komico-pink mb-12 text-5xl">
+                <span className="komico-text-shadow-komico-black">₱49,999</span>
+                <br />
+                <span className="text-komico-black font-sans text-xl font-semibold">
+                  /month
+                </span>
+              </h2>
+              <p className="text-komico-black mb-4 leading-tight">
+                For brands going for full market dominance
+              </p>
+              <p className="text-komico-black mb-2 leading-tight font-bold">
+                Everything in Komico Pro, plus:
+              </p>
+              <div className="grid w-full grid-cols-[auto_1fr] place-items-center gap-y-2">
+                <PricingItem>20+ premium assets (daily posting)</PricingItem>
+                <PricingItem>Meta Ads + Google Search Ads</PricingItem>
+                <PricingItem>Creator sourcing & management</PricingItem>
+                <PricingItem>Full web architecture & automations</PricingItem>
+                <PricingItem italic>
+                  Bonus: 3 months free web hosting
+                </PricingItem>
+              </div>
+            </div>
+          </div>
+
+          <div className="bg-komico-blue flex h-full w-full max-w-96 flex-col items-center justify-center gap-12 rounded-2xl bg-top p-8 lg:max-w-6xl lg:flex-row lg:gap-6">
+            <h3 className="font-header text-komico-yellow komico-text-shadow-komico-black mt-0 mb-0 translate-y-1.5 text-center text-4xl lg:text-left">
+              Ready to Build Something Loud?
+            </h3>
+            <Link
+              to="https://cal.com/komicostudio/30min"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={cn(
+                buttonVariants({ variant: "default", size: "lg" }),
+                "bg-komico-yellow font-header border-komico-black hover:border-komico-yellow hover:bg-komico-black hover:text-komico-yellow h-12 w-fit translate-y-0.5 rounded-full border-4 px-6 text-lg no-underline! drop-shadow-[4px_4px_0px_var(--color-komico-black)] transition duration-250 ease-in-out",
+              )}
+            >
+              <span className="translate-y-0.5">Book Consultation Now! </span>
+            </Link>
+          </div>
+        </section>
+
+        <Contact />
       </main>
 
       <Footer className="mb-20 md:mb-0" />

@@ -17,9 +17,9 @@ import { useMediaQuery } from "react-responsive";
 import clsx from "clsx";
 
 function Magara() {
-  const magaraMainBannerRef = useRef<HTMLImageElement>(null);
-  const magaraFrontLastRowImagesRef = useRef<HTMLDivElement>(null);
-  const magaraFrontTextRef = useRef<HTMLDivElement>(null);
+  // const magaraMainBannerRef = useRef<HTMLImageElement>(null);
+  // const magaraFrontLastRowImagesRef = useRef<HTMLDivElement>(null);
+  // const magaraFrontTextRef = useRef<HTMLDivElement>(null);
 
   const magaraIdeaFirstImageRef = useRef<HTMLImageElement>(null);
   const magaraIdeaLastRowImagesRef = useRef<HTMLDivElement>(null);
@@ -34,26 +34,26 @@ function Magara() {
       let mm = gsap.matchMedia(); // AI: moved inside the hook so React re-renders don't destroy it
 
       mm.add("(min-width: 1536px) and (min-height: 864px)", () => {
-        gsap.fromTo(
-          magaraFrontTextRef.current,
-          {
-            // GSAP reads the DOM directly when the animation initializes or refreshes.
-            // No React state delays, no stale closures.
-            height: () => `${magaraMainBannerRef.current?.offsetHeight || 0}px`,
-          },
-          {
-            height: "auto",
-            ease: "none",
-            scrollTrigger: {
-              trigger: magaraFrontLastRowImagesRef.current,
-              start: "top 50%",
-              end: "100% 50%",
-              scrub: 1,
-              // Force ScrollTrigger to call the height function again on resize
-              invalidateOnRefresh: true,
-            },
-          },
-        );
+        //   gsap.fromTo(
+        //     magaraFrontTextRef.current,
+        //     {
+        //       // GSAP reads the DOM directly when the animation initializes or refreshes.
+        //       // No React state delays, no stale closures.
+        //       height: () => `${magaraMainBannerRef.current?.offsetHeight || 0}px`,
+        //     },
+        //     {
+        //       height: "auto",
+        //       ease: "none",
+        //       scrollTrigger: {
+        //         trigger: magaraFrontLastRowImagesRef.current,
+        //         start: "top 50%",
+        //         end: "100% 50%",
+        //         scrub: 1,
+        //         // Force ScrollTrigger to call the height function again on resize
+        //         invalidateOnRefresh: true,
+        //       },
+        //     },
+        //   );
 
         gsap.fromTo(
           magaraIdeaTextRef.current,
@@ -90,13 +90,16 @@ function Magara() {
 
   return (
     <>
-      <main className="bg-floyd-white-pink flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top">
+      <main
+        className="bg-komico-white-pink flex h-fit w-full flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top"
+        id="magara"
+      >
         {/* Project content */}
         <div className="-mt-12 mb-[4.1vh] flex h-fit w-full max-w-[1920px] flex-col gap-y-24 p-8 xl:-mt-32 xl:p-16 2xl:-mt-12">
           {/* Front Section */}
           <section className="grid h-full w-full gap-x-8 gap-y-4 xl:grid-cols-5 2xl:grid-cols-[465px_1fr_1fr_1fr_1fr] 2xl:grid-rows-[auto_auto_auto] 2xl:gap-x-16">
             {/* Supporting text */}
-            <div className="row-start-2 flex h-full w-full flex-col items-start xl:col-span-2 xl:row-span-2 xl:pr-8 2xl:col-span-1 2xl:row-[2/-1] 2xl:pr-0">
+            <div className="row-start-2 flex h-full w-full flex-col items-start xl:col-span-2 xl:row-span-3 xl:pr-8 2xl:col-span-1 2xl:row-[2/-1] 2xl:pr-0">
               <div
                 className={clsx(
                   "flex h-full w-full items-center justify-center",
@@ -108,7 +111,7 @@ function Magara() {
               >
                 <div
                   className="prose prose-lg prose-pink-ink my-8 flex w-full flex-col overflow-y-clip xl:my-0"
-                  ref={magaraFrontTextRef}
+                  // ref={magaraFrontTextRef}
                 >
                   <h3>
                     Magara is a clothing brand which began with a simple
@@ -116,14 +119,14 @@ function Magara() {
                   </h3>
                   <p>
                     Inspired by the MassKara Festival's exuberant colors, masks,
-                    and movement, Magara reimagines thrifted jeans as a canvas
-                    for cultural storytelling. Our team aimed to explore how
-                    local traditions can evolve into a modern, sustainable brand
-                    experience that empowers a new generation to reconnect with
-                    heritage. Leading a team of 6, I had a vision to make each
-                    pair become a one-of-a-kind piece of wearable art,
-                    hand-painted to honor the festival's spirit while reducing
-                    waste and elevating everyday fashion.
+                    and movement, the brand reimagines thrifted jeans as a
+                    canvas for cultural storytelling. Our creative team set out
+                    to explore how local traditions can evolve into a modern,
+                    sustainable brand experience that empowers a new generation
+                    to reconnect with heritage. Under a vision to transform each
+                    pair into a one-of-a-kind piece of wearable art,
+                    hand-painted garments were crafted to honor the festival's
+                    spirit while reducing waste and elevating everyday fashion.
                   </p>
                 </div>
               </div>
@@ -131,10 +134,9 @@ function Magara() {
 
             {/* Images Column */}
             <ProjectDetails
-              tools={["photoshop", "illustrator", "canva"]}
-              projectType="Student Startup"
-              role="President & Head Creative Director"
-              className="justify-self-center xl:col-span-5 xl:col-start-1 xl:row-start-1 xl:justify-self-end 2xl:col-span-4 2xl:col-start-2"
+              projectType="Brand Strategy, Identity Design & E-Commerce Platform"
+              servicesProvided="Complete Brand Identity, Custom Motifs & Design Bible, Product Packaging, Apparel Visuals, & E-Commerce Web Development"
+              className="justify-self-center xl:col-span-3 xl:col-start-3 xl:row-start-1 xl:w-fit xl:place-self-end 2xl:col-span-4 2xl:col-start-2"
             />
 
             {/* Headline */}
@@ -143,8 +145,8 @@ function Magara() {
                 <PhotoView src="/assets/Magara/Magara_Headline.jpg">
                   <img
                     src="/assets/Magara/Magara_Headline.webp"
-                    className="border-floyd-black aspect-3337/1877 h-full w-full border-8 object-cover object-bottom"
-                    ref={magaraMainBannerRef}
+                    className="border-komico-black aspect-3337/1877 h-full w-full border-8 object-cover object-bottom"
+                    // ref={magaraMainBannerRef}
                     // Force GSAP to recalculate sizes the moment the image fully renders
                     onLoad={() => ScrollTrigger.refresh()}
                     loading="eager"
@@ -156,12 +158,12 @@ function Magara() {
               {/* Collage */}
               <div
                 className="row-start-4 flex h-full w-full xl:col-span-3 xl:col-start-3 xl:row-start-3 2xl:col-span-4 2xl:col-start-2"
-                ref={magaraFrontLastRowImagesRef}
+                // ref={magaraFrontLastRowImagesRef}
               >
                 <PhotoView src="/assets/Magara/Magara_Products_2.jpg">
                   <img
                     src="/assets/Magara/Magara_Products_2.webp"
-                    className="border-floyd-black aspect-4756/1877 h-full w-full border-8 object-cover"
+                    className="border-komico-black aspect-4756/1877 h-full w-full border-8 object-cover"
                     loading="eager"
                     alt="Showcase of Magara Pants"
                   ></img>
@@ -179,10 +181,7 @@ function Magara() {
                 <PhotoView src="/assets/Magara/Magara_Process_1.jpg">
                   <img
                     src="/assets/Magara/Magara_Process_1.webp"
-                    className="border-floyd-black aspect-16/9 h-full w-full border-8 object-cover object-bottom"
-                    ref={magaraIdeaFirstImageRef}
-                    // Force GSAP to recalculate sizes the moment the image fully renders
-                    onLoad={() => ScrollTrigger.refresh()}
+                    className="border-komico-black aspect-video h-full w-full border-8 object-cover object-bottom"
                     loading="lazy"
                     alt="Moodboard for Magara's design containing festival and motif references"
                   ></img>
@@ -194,7 +193,7 @@ function Magara() {
                 <PhotoView src="/assets/Magara/Magara_Process_2.jpg">
                   <img
                     src="/assets/Magara/Magara_Process_2.webp"
-                    className="border-floyd-black aspect-4677/2395 h-full w-full border-8 object-cover"
+                    className="border-komico-black aspect-4677/2395 h-full w-full border-8 object-cover"
                     loading="lazy"
                     alt="Sketches of Magara's logo and patterns"
                   ></img>
@@ -209,7 +208,7 @@ function Magara() {
                 <PhotoView src="/assets/Magara/Magara_Process_3.jpg">
                   <img
                     src="/assets/Magara/Magara_Process_3.webp"
-                    className="border-floyd-black aspect-3853/2480 h-full w-full border-8 object-cover"
+                    className="border-komico-black aspect-3853/2480 h-full w-full border-8 object-cover"
                     loading="lazy"
                     alt="Finalized logo and motifs with corresponding names and meaning"
                   ></img>
@@ -223,17 +222,17 @@ function Magara() {
                 className={clsx(
                   "flex h-full w-full items-center justify-center",
                   {
-                    "3xl:top-[45dvh] 2xl:sticky 2xl:top-[40dvh] 2xl:h-fit 2xl:items-start":
+                    "3xl:top-[45dvh] 2xl:sticky 2xl:top-[22dvh] 2xl:h-fit 2xl:items-start":
                       is2xlHeight,
                   },
                 )}
               >
                 <div
-                  className="prose prose-lg prose-pink-ink my-8 flex w-full flex-col xl:my-0 2xl:overflow-y-clip"
-                  ref={magaraIdeaTextRef}
+                  className="prose prose-lg prose-pink-ink my-8 flex h-auto w-full flex-col xl:my-0 2xl:overflow-y-clip"
+                  // ref={magaraIdeaTextRef}
                 >
-                  <h1 className="font-header floyd-text-shadow-floyd-pink text-floyd-yellow text-6xl tracking-wide 2xl:mt-1">
-                    The Idea
+                  <h1 className="font-header komico-text-shadow-komico-pink text-komico-yellow text-6xl tracking-wide 2xl:mt-1">
+                    The Vision
                   </h1>
                   <p className="mt-0">
                     Gen Z in the Philippines has built a strong identity around
@@ -241,10 +240,18 @@ function Magara() {
                     personalizing them, and choosing sustainability over fast
                     fashion.
                     <br />
+                    <br />
                     We thought: if festival culture feels distant to younger
                     generations, then the most natural way to reconnect them is
                     through something they already value: self-expression
                     through upcycled clothing.
+                    <br />
+                    <br />
+                    To bring this vision to life, Komiko Studio developed a
+                    comprehensive service package for Magara—blending custom
+                    digital storytelling, social media strategy, and brand asset
+                    development to position the upcycled clothing line as a
+                    modern cultural movement.
                   </p>
                 </div>
               </div>
@@ -255,7 +262,7 @@ function Magara() {
         {/* Brand Identity Section */}
         <section className="flex h-fit w-full max-w-[1920px] flex-col items-center bg-black bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-5 xl:p-10">
           <div className="flex h-fit w-full max-w-none flex-col-reverse items-center justify-center px-4 md:mt-12.5 md:flex-row md:items-start md:justify-between">
-            <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-pink mb-13.5 text-center text-6xl tracking-wide md:text-left">
+            <h1 className="font-header text-komico-yellow komico-text-shadow-komico-pink mb-13.5 text-center text-6xl tracking-wide md:text-left">
               Brand Identity
             </h1>
             <img
@@ -325,8 +332,8 @@ function Magara() {
         </section>
 
         {/* Development Section */}
-        <section className="bg-floyd-white-pink flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
-          <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-pink mt-12.5 mb-13.5 text-4xl md:text-6xl">
+        <section className="bg-komico-white-pink flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+          <h1 className="font-header text-komico-yellow komico-text-shadow-komico-pink mt-12.5 mb-13.5 text-4xl md:text-6xl">
             Development
           </h1>
 
@@ -340,7 +347,7 @@ function Magara() {
                 loop
                 playsInline
                 ref={videoRef}
-                className="border-floyd-black col-span-1 h-full w-full border-8"
+                className="border-komico-black col-span-1 h-full w-full border-8"
                 aria-label="Drafts of Magara pants with their corresponding reference"
               >
                 <source
@@ -353,7 +360,7 @@ function Magara() {
               <PhotoView src="/assets/Magara/Magara_Development_2.jpg">
                 <img
                   src="/assets/Magara/Magara_Development_2.webp"
-                  className="border-floyd-black col-span-1 aspect-2/3 h-full w-full border-8"
+                  className="border-komico-black col-span-1 aspect-2/3 h-full w-full border-8"
                   loading="lazy"
                   alt="One of Magara's members painting a pair of pants by hand"
                 ></img>
@@ -367,7 +374,7 @@ function Magara() {
                   loop
                   playsInline
                   ref={videoRef}
-                  className="border-floyd-black h-full w-full border-8"
+                  className="border-komico-black h-full w-full border-8"
                   aria-label="Sketch and mockup of Magara's exhibit booth"
                 >
                   <source
@@ -381,8 +388,8 @@ function Magara() {
         </section>
 
         {/* Products Section */}
-        <section className="bg-floyd-pink border-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center border-y-12 bg-[url(/assets/Textures/Texture_Content_Pink.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
-          <h1 className="font-header text-floyd-white floyd-text-shadow-floyd-black mt-12.5 mb-13.5 text-6xl">
+        <section className="bg-komico-pink border-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center border-y-12 bg-[url(/assets/Textures/Texture_Content_Pink.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+          <h1 className="font-header text-komico-white komico-text-shadow-komico-black mt-12.5 mb-13.5 text-6xl">
             Products
           </h1>
 
@@ -392,7 +399,7 @@ function Magara() {
               <PhotoView src="/assets/Magara/Magara_Products_1.jpg">
                 <img
                   src="/assets/Magara/Magara_Products_1.webp"
-                  className="border-floyd-black col-span-1 aspect-1679/978 h-fit w-full border-8 object-cover lg:col-span-2"
+                  className="border-komico-black col-span-1 aspect-1679/978 h-fit w-full border-8 object-cover lg:col-span-2"
                   loading="lazy"
                   alt="Collage of Magara's design shown through apparel, product tag, and ID card"
                 ></img>
@@ -402,7 +409,7 @@ function Magara() {
               <PhotoView src="/assets/Magara/Magara_Products_3.jpg">
                 <img
                   src="/assets/Magara/Magara_Products_3.webp"
-                  className="border-floyd-black col-span-1 aspect-3853/2977 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-3853/2977 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Magara corporate uniform"
                 ></img>
@@ -412,7 +419,7 @@ function Magara() {
               <PhotoView src="/assets/Magara/Magara_Products_4.jpg">
                 <img
                   src="/assets/Magara/Magara_Products_4.webp"
-                  className="border-floyd-black col-span-1 aspect-3853/2977 h-fit w-fit border-8 object-cover"
+                  className="border-komico-black col-span-1 aspect-3853/2977 h-fit w-fit border-8 object-cover"
                   loading="lazy"
                   alt="Magara product tags"
                 ></img>
@@ -422,8 +429,8 @@ function Magara() {
         </section>
 
         {/* Store Website Section */}
-        <section className="bg-floyd-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
-          <h1 className="font-header text-floyd-yellow floyd-text-shadow-floyd-pink mt-12.5 mb-13.5 text-6xl">
+        <section className="bg-komico-black flex h-fit w-full max-w-[1920px] flex-col items-center bg-[url(/assets/Textures/Texture_Content_Black.webp)] bg-size-[100%_auto] bg-top p-8 xl:p-16">
+          <h1 className="font-header text-komico-yellow komico-text-shadow-komico-pink mt-12.5 mb-13.5 text-6xl">
             Store Website
           </h1>
 
