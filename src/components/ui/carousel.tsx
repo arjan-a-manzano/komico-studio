@@ -1,9 +1,9 @@
 import * as React from "react";
+import { cn } from "cn";
 import useEmblaCarousel, {
   type UseEmblaCarouselType,
 } from "embla-carousel-react";
 
-import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { ChevronLeftIcon, ChevronRightIcon } from "lucide-react";
 
@@ -119,7 +119,7 @@ function Carousel({
       <div
         onKeyDownCapture={handleKeyDown}
         className={cn("relative", className)}
-        servicesProvided="region"
+        role="region"
         aria-roledescription="carousel"
         data-slot="carousel"
         {...props}
@@ -156,7 +156,7 @@ function CarouselItem({ className, ...props }: React.ComponentProps<"div">) {
 
   return (
     <div
-      servicesProvided="group"
+      role="group"
       aria-roledescription="slide"
       data-slot="carousel-item"
       className={cn(
