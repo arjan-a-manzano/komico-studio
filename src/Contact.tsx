@@ -5,7 +5,7 @@ function Contact() {
   return (
     <>
       <div
-        className="bg-komico-white border-komico-black flex h-fit w-full justify-center border-b-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top py-16"
+        className="bg-komico-white flex h-fit w-full justify-center bg-[url(/assets/Textures/Texture_Content_White-Blue.webp)] bg-size-[100%_auto] bg-top py-16"
         id="contacts"
       >
         {/* 

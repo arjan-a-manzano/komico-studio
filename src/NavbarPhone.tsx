@@ -2,6 +2,7 @@ import {
   HouseIcon,
   BriefcaseIcon,
   PaperPlaneTiltIcon,
+  CalendarCheckIcon,
 } from "@phosphor-icons/react";
 
 import { Link, useLocation } from "react-router";
@@ -15,8 +16,10 @@ interface NavbarPhoneProps {
 function NavbarPhone({ navbarVisible = true }: NavbarPhoneProps) {
   const { pathname, hash } = useLocation();
   const isHomeActive = pathname === "/" && (!hash || hash === "#");
-  const isProjectsActive = pathname === "/" && hash === "#magara";
+  const isProjectsActive = pathname.startsWith("/projects");
   const isContactActive = pathname === "/" && hash === "#contacts";
+
+  const isBookActive = pathname === "/" && hash === "#book";
 
   const mobileActiveNavIconStyle = "fill-komico-blue stroke-65 mb-2";
   const mobileInactiveNavIconStyle = "fill-komico-white stroke-50 mb-1";
@@ -42,7 +45,7 @@ function NavbarPhone({ navbarVisible = true }: NavbarPhoneProps) {
       )}
 
       <div className="bg-komico-yellow border-komico-black fixed bottom-0 z-50 flex h-20 w-screen items-end justify-center overflow-y-visible border-t-12 bg-[url(/assets/Textures/Texture_Content_White-Blue.webp),url(/assets/Textures/Texture_Slanted-Title.webp)] bg-size-[250%_auto] bg-top bg-no-repeat bg-blend-darken md:hidden">
-        <nav className="grid h-fit w-full max-w-107.5 grid-cols-3 items-end overflow-y-visible p-2 [&>*>*]:flex [&>*>*]:h-1 [&>*>*]:w-full [&>*>*]:flex-col [&>*>*]:items-center [&>*>*]:justify-end">
+        <nav className="grid h-fit w-full max-w-107.5 grid-cols-4 items-end overflow-y-visible p-2 [&>*>*]:flex [&>*>*]:h-1 [&>*>*]:w-full [&>*>*]:flex-col [&>*>*]:items-center [&>*>*]:justify-end">
           <Link to="/">
             <div>
               <HouseIcon
@@ -64,7 +67,7 @@ function NavbarPhone({ navbarVisible = true }: NavbarPhoneProps) {
             </div>
           </Link>
 
-          <Link to="/#magara">
+          <Link to="/projects">
             <div>
               <BriefcaseIcon
                 size={isProjectsActive ? 60 : 52}
@@ -81,6 +84,27 @@ function NavbarPhone({ navbarVisible = true }: NavbarPhoneProps) {
                 })}
               >
                 Projects
+              </p>
+            </div>
+          </Link>
+
+          <Link to="/#book">
+            <div>
+              <CalendarCheckIcon
+                size={isBookActive ? 60 : 52}
+                weight="fill"
+                className={clsx(`${mobileBaseNavIconStyle}`, {
+                  [`${mobileActiveNavIconStyle}`]: isBookActive,
+                  [`${mobileInactiveNavIconStyle}`]: !isBookActive,
+                })}
+              />
+              <p
+                className={clsx(`${mobileBaseNavLabelStyle}`, {
+                  [`${mobileActiveNavLabelStyle}`]: isBookActive,
+                  [`${mobileInactiveNavLabelStyle}`]: !isBookActive,
+                })}
+              >
+                Book
               </p>
             </div>
           </Link>

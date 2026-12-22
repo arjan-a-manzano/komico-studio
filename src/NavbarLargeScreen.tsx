@@ -23,7 +23,7 @@ function NavbarLargeScreen() {
                   Home
                 </Link>
 
-                <Link className={"text-komico-black"} to="/#magara">
+                <Link className={"text-komico-black"} to="/projects">
                   Projects
                 </Link>
 
@@ -33,15 +33,15 @@ function NavbarLargeScreen() {
               </div>
 
               <Link
-                to="https://cal.com/komicostudio/30min"
-                target="_blank"
-                rel="noopener noreferrer"
+                to="/#book"
+                
+                
                 className={cn(
                   buttonVariants({ variant: "default", size: "lg" }),
                   "bg-komico-blue font-header border-komico-black hover:border-komico-blue hover:bg-komico-yellow hover:text-komico-blue text-komico-yellow rounded-full border-4 px-4 text-lg transition duration-250 ease-in-out",
                 )}
               >
-                <span className="translate-y-0.5">Book a Consultation</span>
+                <span className="translate-y-0.5">Book a Meeting</span>
               </Link>
             </nav>
           </div>

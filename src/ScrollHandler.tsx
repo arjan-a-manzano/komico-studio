@@ -10,21 +10,35 @@ interface ScrollHandlerProps {
 }
 
 export default function ScrollHandler({ offset = 0 }: ScrollHandlerProps) {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
 
   useEffect(() => {
     if (hash) {
       const id = hash.replace("#", "");
 
+      /* Images that load mid-scroll move the target, so re-aim on arrival */
+      const aim = (element: HTMLElement, duration: number, retries: number) => {
+        gsap.to(window, {
+          duration,
+          scrollTo: { y: element, offsetY: offset, autoKill: true },
+          ease: "power2.inOut",
+          overwrite: "auto",
+          onComplete: () => {
+            const drift = element.getBoundingClientRect().top - offset;
+            const atBottom =
+              window.innerHeight + window.scrollY >=
+              document.documentElement.scrollHeight - 2;
+            if (retries > 0 && Math.abs(drift) > 20 && !atBottom) {
+              aim(element, 0.4, retries - 1);
+            }
+          },
+        });
+      };
+
       const scrollToElement = () => {
         const element = document.getElementById(id);
         if (element) {
-          gsap.to(window, {
-            duration: 1.2,
-            scrollTo: { y: element, offsetY: offset },
-            ease: "power2.inOut",
-            overwrite: "auto",
-          });
+          aim(element, 1.2, 4);
           return true;
         }
         return false;
@@ -52,7 +66,7 @@ export default function ScrollHandler({ offset = 0 }: ScrollHandlerProps) {
         overwrite: "auto",
       });
     }
-  }, [pathname, hash, offset]);
+  }, [pathname, hash, key, offset]);
 
   return null;
 }

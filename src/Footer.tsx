@@ -22,7 +22,8 @@ function Footer({ className = "" }: FooterProps) {
           </div>
           <div className="*:text-komico-yellow *:font-header *:hover:text-komico-black *:komico-text-shadow-komico-black *:hover:komico-text-shadow-komico-yellow col-span-1 row-start-2 mt-12 flex h-fit w-full flex-col gap-6 *:text-xl *:transition *:duration-250 *:ease-in-out md:col-span-3 md:row-start-1 md:mt-0 md:flex-row md:justify-end md:gap-16">
             <Link to="/">Home</Link>
-            <Link to="/#magara">Projects</Link>
+            <Link to="/projects">Projects</Link>
+            <Link to="/#book">Book</Link>
             <Link to="/#contacts">Contact</Link>
           </div>
         </div>
