@@ -5,6 +5,7 @@ import "./index.css";
 
 import Home from "./Home.tsx";
 import ProjectsPage from "./ProjectsPage.tsx";
+import GuidePage from "./guides/GuidePage.tsx";
 
 import { BrowserRouter, Routes, Route } from "react-router";
 
@@ -17,6 +18,7 @@ createRoot(document.getElementById("root")!).render(
       <Routes>
         <Route index element={<Home />}></Route>
         <Route path="projects/:slug?" element={<ProjectsPage />}></Route>
+        <Route path="guides/:slug" element={<GuidePage />}></Route>
       </Routes>
     </BrowserRouter>
   </StrictMode>,
