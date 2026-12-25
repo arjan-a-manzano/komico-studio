@@ -31,8 +31,8 @@ const services = [
     span: "lg:col-span-5",
   },
   {
-    title: "Custom Web & System Development",
-    text: "We create custom websites and the tailored systems needed to run your business seamlessly. We deliver smart tech solutions that provide a flawless user experience and scale with your growth.",
+    title: "Websites & Business Automation",
+    text: "We create custom websites and the automations that run your business in the background, from lead follow-ups to abandoned-cart and repeat-purchase emails. Smart systems that save you time and scale with your growth.",
     Icon: CodeIcon,
     color: "bg-komico-black",
     span: "lg:col-span-7",
@@ -48,9 +48,9 @@ function Services() {
             Upgrade Your Digital Presence to Scale Your Business
           </h2>
           <p className="mt-6 text-lg">
-            We build cohesive brand identities, launch high-converting Meta ads,
-            plus develop custom web systems—everything required to help your
-            business stand out.
+            We build cohesive brand identities, produce reels and launch
+            high-converting Meta ads, plus develop websites and automations,
+            everything a growing brand needs to stand out.
           </p>
         </Reveal>
 

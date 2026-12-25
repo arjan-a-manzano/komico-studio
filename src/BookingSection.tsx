@@ -11,17 +11,17 @@ import { BOOKING_URL } from "./booking";
 const steps = [
   {
     title: "Pick a time",
-    text: "Choose a 30-minute slot that works for you.",
+    text: "Choose a 30-minute slot. Times show in your own time zone.",
     Icon: CalendarCheckIcon,
   },
   {
     title: "Tell us your goals",
-    text: "Walk us through your business and where you want it to go.",
+    text: "Walk us through your brand, or your agency's clients, and where you want to go.",
     Icon: ChatsCircleIcon,
   },
   {
     title: "Plan the next move",
-    text: "We talk through how we can help and what comes next.",
+    text: "We scope exactly what you need and send a tailored proposal.",
     Icon: RocketLaunchIcon,
   },
 ];
@@ -38,8 +38,8 @@ function BookingSection() {
             Stop Scrolling & Start Scaling
           </h2>
           <p className="text-komico-white mt-6 text-lg">
-            Ready to build something loud? Book a meeting with us and let's talk
-            about your brand.
+            Whether you're a brand ready to grow or an agency that needs extra
+            hands, book a free 30-minute call and let's build something loud.
           </p>
         </Reveal>
 

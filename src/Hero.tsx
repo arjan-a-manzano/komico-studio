@@ -113,8 +113,9 @@ function Hero() {
               <div className="hero-item mt-8 w-full xl:w-fit">
                 <div className="bg-komico-white p-4 drop-shadow-[6px_6px_0px_var(--color-komico-black)]">
                   <p className="text-lg">
-                    Crafting standout brand identities, digital experiences, and
-                    marketing assets designed to scale your business.
+                    A Philippine creative studio for brands and agencies in
+                    Australia, the US and beyond. Brand identities, scroll-stopping
+                    reels, Meta ads and websites, built to scale your business.
                   </p>
                 </div>
               </div>

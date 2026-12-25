@@ -46,7 +46,7 @@ function Contact() {
                 </h4>
                 <div className="border-komico-black mx-1 w-[1fr] translate-y-[-30%] border-b-2 border-dashed md:translate-y-[-25%]"></div>
                 <p className="text-lg font-bold md:text-3xl">
-                  +63 0960 395 1218
+                  +63 960 395 1218
                 </p>
                 <h4 className="font-header translate-y-0.5 text-right text-lg md:text-4xl">
                   Facebook
